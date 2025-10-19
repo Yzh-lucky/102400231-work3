@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE configuration
+        PUBLIC "-//mybatis.org//DTD Config 3.0//EN"
+        "https://mybatis.org/dtd/mybatis-3-config.dtd">
+<configuration>
+    <!--引入数据库配置文件-->
+    <properties resource="db.properties"/>
+    <!--设置-->
+    <settings>
+        <!--将数据库字段名映射遵循驼峰命名法-->
+        <setting name="mapUnderscoreToCamelCase" value="true"/>
+        <setting name="logImpl" value="LOG4J"/>
+    </settings>
+    <!--类型别名-->
+    <typeAliases>
+        <typeAlias type="Y.pojo.Order" alias="Order"/>
+        <typeAlias type="Y.pojo.Product" alias="Product"/>
+        <typeAlias type="Y.pojo.OrderProduct" alias="OrderProduct"/>
+    </typeAliases>
+    <!--环境配置-->
+    <environments default="development">
+        <environment id="development">
+            <transactionManager type="JDBC"/><!--事务管理器(可以换成其他的，但一般是JDBC)-->
+            <dataSource type="Y.druid.DruidDataSourceFactory"><!--数据源/连接池(可以换成其他的，但一般是POOLED)-->
+                <property name="driverClassName" value="${jdbc.driver}"/>
+                <property name="url" value="${jdbc.url}"/>
+                <property name="username" value="${jdbc.username}"/>
+                <property name="password" value="${jdbc.password}"/>
+                <!-- Druid 连接池配置（可选，根据需要添加） -->
+                <property name="initialSize" value="5"/>         <!-- 初始连接数 -->
+                <property name="maxActive" value="20"/>          <!-- 最大连接数 -->
+                <property name="minIdle" value="5"/>             <!-- 最小空闲连接数 -->
+                <property name="maxWait" value="60000"/>         <!-- 获取连接超时时间（毫秒） -->
+                <property name="validationQuery" value="SELECT 1"/> <!-- 连接验证 SQL -->
+                <property name="testWhileIdle" value="true"/>    <!-- 空闲时验证连接有效性 -->
+            </dataSource>
+        </environment>
+    </environments>
+    <!--映射器(配置接口)-->
+    <mappers>
+        <mapper resource="Y/mappers/OrderMapper.xml"/>
+        <mapper resource="Y/mappers/ProductMapper.xml"/>
+        <mapper resource="Y/mappers/OrderProductMapper.xml"/>
+        <mapper resource="Y/utils/Update.xml"/>
+    </mappers>
+
+
+</configuration>

@@ -1,0 +1,1146 @@
+[DEBUG][2025-09-24 19:10:46,361{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-24 19:10:46,362{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-24 19:13:38,560{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-24 19:13:38,561{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-24 19:17:32,655{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-24 19:17:32,656{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-24 19:19:45,837{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-24 19:19:45,838{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-24 19:20:04,780{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-24 19:20:04,781{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-24 19:27:45,220{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-24 19:27:45,221{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-24 19:30:18,141{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-24 19:30:18,142{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-24 19:31:29,607{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-24 19:31:29,608{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-24 19:31:29,722{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Opening JDBC Connection
+[INFO][2025-09-24 19:31:30,367{yy-MM-dd]][com.alibaba.druid.pool.DruidDataSource]{dataSource-1} inited
+[DEBUG][2025-09-24 19:31:30,370{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Setting autocommit to false on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@7d3d101b]
+[DEBUG][2025-09-24 19:31:30,374{yy-MM-dd]][Y.mappers.OrderMapper.selectAll]==>  Preparing: select * from order
+[DEBUG][2025-09-24 19:31:30,390{yy-MM-dd]][Y.mappers.OrderMapper.selectAll]==> Parameters: 
+[DEBUG][2025-09-24 19:32:17,264{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-24 19:32:17,266{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-24 19:32:17,383{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Opening JDBC Connection
+[INFO][2025-09-24 19:32:17,929{yy-MM-dd]][com.alibaba.druid.pool.DruidDataSource]{dataSource-1} inited
+[DEBUG][2025-09-24 19:32:17,930{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Setting autocommit to false on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@7d3d101b]
+[DEBUG][2025-09-24 19:32:17,935{yy-MM-dd]][Y.mappers.OrderMapper.selectAll]==>  Preparing: select * from order_information.order
+[DEBUG][2025-09-24 19:32:17,951{yy-MM-dd]][Y.mappers.OrderMapper.selectAll]==> Parameters: 
+[DEBUG][2025-09-24 19:32:17,972{yy-MM-dd]][Y.mappers.OrderMapper.selectAll]<==      Total: 22
+[DEBUG][2025-09-24 19:32:17,973{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Resetting autocommit to true on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@7d3d101b]
+[DEBUG][2025-09-24 19:32:17,975{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Closing JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@7d3d101b]
+[DEBUG][2025-09-24 19:37:13,286{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-24 19:37:13,287{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-24 19:37:13,402{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Opening JDBC Connection
+[INFO][2025-09-24 19:37:13,962{yy-MM-dd]][com.alibaba.druid.pool.DruidDataSource]{dataSource-1} inited
+[DEBUG][2025-09-24 19:37:13,964{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Setting autocommit to false on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@5be49b60]
+[DEBUG][2025-09-24 19:37:13,968{yy-MM-dd]][Y.mappers.OrderMapper.selectAll]==>  Preparing: select * from order_information.order
+[DEBUG][2025-09-24 19:37:13,985{yy-MM-dd]][Y.mappers.OrderMapper.selectAll]==> Parameters: 
+[DEBUG][2025-09-24 19:37:14,004{yy-MM-dd]][Y.mappers.OrderMapper.selectAll]<==      Total: 22
+[DEBUG][2025-09-24 19:37:14,005{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Resetting autocommit to true on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@5be49b60]
+[DEBUG][2025-09-24 19:37:14,006{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Closing JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@5be49b60]
+[DEBUG][2025-09-24 19:50:16,376{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-24 19:50:16,377{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-24 19:51:34,490{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-24 19:51:34,491{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-24 19:52:51,582{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-24 19:52:51,583{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-24 19:53:40,652{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-24 19:53:40,653{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-24 19:53:40,797{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Opening JDBC Connection
+[INFO][2025-09-24 19:53:41,455{yy-MM-dd]][com.alibaba.druid.pool.DruidDataSource]{dataSource-1} inited
+[DEBUG][2025-09-24 19:53:41,457{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Setting autocommit to false on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@78aa1f72]
+[DEBUG][2025-09-24 19:53:41,463{yy-MM-dd]][Y.mappers.OrderMapper.selectAll]==>  Preparing: select * from order_information.order
+[DEBUG][2025-09-24 19:53:41,478{yy-MM-dd]][Y.mappers.OrderMapper.selectAll]==> Parameters: 
+[DEBUG][2025-09-24 19:53:41,502{yy-MM-dd]][Y.mappers.OrderMapper.selectAll]<==      Total: 22
+[DEBUG][2025-09-24 19:53:41,503{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Resetting autocommit to true on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@78aa1f72]
+[DEBUG][2025-09-24 19:53:41,504{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Closing JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@78aa1f72]
+[DEBUG][2025-09-24 19:53:54,744{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-24 19:53:54,744{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-24 19:53:54,885{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Opening JDBC Connection
+[INFO][2025-09-24 19:53:55,469{yy-MM-dd]][com.alibaba.druid.pool.DruidDataSource]{dataSource-1} inited
+[DEBUG][2025-09-24 19:53:55,472{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Setting autocommit to false on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@78aa1f72]
+[DEBUG][2025-09-24 19:53:55,476{yy-MM-dd]][Y.mappers.ProductMapper.selectAll]==>  Preparing: select * from product_information
+[DEBUG][2025-09-24 19:53:55,492{yy-MM-dd]][Y.mappers.ProductMapper.selectAll]==> Parameters: 
+[DEBUG][2025-09-24 19:57:55,105{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-24 19:57:55,105{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-24 19:57:55,209{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Opening JDBC Connection
+[INFO][2025-09-24 19:57:55,756{yy-MM-dd]][com.alibaba.druid.pool.DruidDataSource]{dataSource-1} inited
+[DEBUG][2025-09-24 19:57:55,758{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Setting autocommit to false on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@6304101a]
+[DEBUG][2025-09-24 19:57:55,763{yy-MM-dd]][Y.mappers.ProductMapper.selectAll]==>  Preparing: select * from product_information
+[DEBUG][2025-09-24 19:57:55,778{yy-MM-dd]][Y.mappers.ProductMapper.selectAll]==> Parameters: 
+[DEBUG][2025-09-24 20:00:36,817{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-24 20:00:36,818{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-24 20:00:36,952{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Opening JDBC Connection
+[INFO][2025-09-24 20:00:37,498{yy-MM-dd]][com.alibaba.druid.pool.DruidDataSource]{dataSource-1} inited
+[DEBUG][2025-09-24 20:00:37,500{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Setting autocommit to false on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@78aa1f72]
+[DEBUG][2025-09-24 20:00:37,505{yy-MM-dd]][Y.mappers.ProductMapper.selectAll]==>  Preparing: select * from order_information.product_information
+[DEBUG][2025-09-24 20:00:37,520{yy-MM-dd]][Y.mappers.ProductMapper.selectAll]==> Parameters: 
+[DEBUG][2025-09-24 20:01:05,503{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-24 20:01:05,504{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-24 20:01:05,625{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Opening JDBC Connection
+[INFO][2025-09-24 20:01:06,171{yy-MM-dd]][com.alibaba.druid.pool.DruidDataSource]{dataSource-1} inited
+[DEBUG][2025-09-24 20:01:06,174{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Setting autocommit to false on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@78aa1f72]
+[DEBUG][2025-09-24 20:01:06,178{yy-MM-dd]][Y.mappers.OrderMapper.selectAll]==>  Preparing: select * from order
+[DEBUG][2025-09-24 20:01:06,190{yy-MM-dd]][Y.mappers.OrderMapper.selectAll]==> Parameters: 
+[DEBUG][2025-09-24 20:02:54,434{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-24 20:02:54,435{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-24 20:02:54,556{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Opening JDBC Connection
+[INFO][2025-09-24 20:02:55,120{yy-MM-dd]][com.alibaba.druid.pool.DruidDataSource]{dataSource-1} inited
+[DEBUG][2025-09-24 20:02:55,122{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Setting autocommit to false on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@4b7dc788]
+[DEBUG][2025-09-24 20:02:55,127{yy-MM-dd]][Y.mappers.ProductMapper.selectAll]==>  Preparing: select * from order_information.product_information
+[DEBUG][2025-09-24 20:02:55,143{yy-MM-dd]][Y.mappers.ProductMapper.selectAll]==> Parameters: 
+[DEBUG][2025-09-24 20:05:00,408{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-24 20:05:00,409{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-24 20:05:00,524{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Opening JDBC Connection
+[INFO][2025-09-24 20:05:01,067{yy-MM-dd]][com.alibaba.druid.pool.DruidDataSource]{dataSource-1} inited
+[DEBUG][2025-09-24 20:05:01,069{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Setting autocommit to false on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@78aa1f72]
+[DEBUG][2025-09-24 20:05:01,073{yy-MM-dd]][Y.mappers.ProductMapper.selectAll]==>  Preparing: select product_code,product_name,product_price from order_information.product_information
+[DEBUG][2025-09-24 20:05:01,087{yy-MM-dd]][Y.mappers.ProductMapper.selectAll]==> Parameters: 
+[DEBUG][2025-09-24 20:05:01,102{yy-MM-dd]][Y.mappers.ProductMapper.selectAll]<==      Total: 6
+[DEBUG][2025-09-24 20:05:01,103{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Resetting autocommit to true on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@78aa1f72]
+[DEBUG][2025-09-24 20:05:01,104{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Closing JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@78aa1f72]
+[DEBUG][2025-09-24 20:13:42,122{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-24 20:13:42,123{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-24 20:13:42,244{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Opening JDBC Connection
+[INFO][2025-09-24 20:13:42,806{yy-MM-dd]][com.alibaba.druid.pool.DruidDataSource]{dataSource-1} inited
+[DEBUG][2025-09-24 20:13:42,808{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Setting autocommit to false on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@5e403b4a]
+[DEBUG][2025-09-24 20:13:42,814{yy-MM-dd]][Y.mappers.ProductMapper.selectProductById]==>  Preparing: select product_code,product_name,product_price for order_information.product_information where product_code = ?
+[DEBUG][2025-09-24 20:13:42,828{yy-MM-dd]][Y.mappers.ProductMapper.selectProductById]==> Parameters: 1(Integer)
+[DEBUG][2025-09-24 20:18:28,573{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-24 20:18:28,574{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-24 20:18:28,712{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Opening JDBC Connection
+[INFO][2025-09-24 20:18:29,298{yy-MM-dd]][com.alibaba.druid.pool.DruidDataSource]{dataSource-1} inited
+[DEBUG][2025-09-24 20:18:29,300{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Setting autocommit to false on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@5117dd67]
+[DEBUG][2025-09-24 20:18:29,304{yy-MM-dd]][Y.mappers.ProductMapper.selectProductById]==>  Preparing: select `product_code`,`product_name`,`product_price` for `order_information.product_information` where `product_code` = ?
+[DEBUG][2025-09-24 20:18:29,319{yy-MM-dd]][Y.mappers.ProductMapper.selectProductById]==> Parameters: 1(Integer)
+[DEBUG][2025-09-24 20:19:33,951{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-24 20:19:33,952{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-24 20:19:34,087{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Opening JDBC Connection
+[INFO][2025-09-24 20:19:34,622{yy-MM-dd]][com.alibaba.druid.pool.DruidDataSource]{dataSource-1} inited
+[DEBUG][2025-09-24 20:19:34,623{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Setting autocommit to false on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@5e403b4a]
+[DEBUG][2025-09-24 20:19:34,627{yy-MM-dd]][Y.mappers.ProductMapper.selectProductById]==>  Preparing: select `product_code`,`product_name`,`product_price` from `order_information.product_information` where `product_code` = ?
+[DEBUG][2025-09-24 20:19:34,642{yy-MM-dd]][Y.mappers.ProductMapper.selectProductById]==> Parameters: 1(Integer)
+[DEBUG][2025-09-24 20:21:10,759{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-24 20:21:10,761{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-24 20:21:10,890{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Opening JDBC Connection
+[INFO][2025-09-24 20:21:11,432{yy-MM-dd]][com.alibaba.druid.pool.DruidDataSource]{dataSource-1} inited
+[DEBUG][2025-09-24 20:21:11,434{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Setting autocommit to false on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@5e403b4a]
+[DEBUG][2025-09-24 20:21:11,437{yy-MM-dd]][Y.mappers.ProductMapper.selectProductById]==>  Preparing: select `product_code`,`product_name`,`product_price` from order_information.product_information where `product_code` = ?
+[DEBUG][2025-09-24 20:21:11,452{yy-MM-dd]][Y.mappers.ProductMapper.selectProductById]==> Parameters: 1(Integer)
+[DEBUG][2025-09-24 20:21:11,469{yy-MM-dd]][Y.mappers.ProductMapper.selectProductById]<==      Total: 1
+[DEBUG][2025-09-24 20:21:11,471{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Resetting autocommit to true on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@5e403b4a]
+[DEBUG][2025-09-24 20:21:11,471{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Closing JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@5e403b4a]
+[DEBUG][2025-09-24 20:22:20,185{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-24 20:22:20,186{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-24 20:22:20,314{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Opening JDBC Connection
+[INFO][2025-09-24 20:22:20,890{yy-MM-dd]][com.alibaba.druid.pool.DruidDataSource]{dataSource-1} inited
+[DEBUG][2025-09-24 20:22:20,893{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Setting autocommit to false on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@5e403b4a]
+[DEBUG][2025-09-24 20:22:20,897{yy-MM-dd]][Y.mappers.ProductMapper.selectProductById]==>  Preparing: select `product_code`,`product_name`,`product_price` from `order_information`.`product_information` where `product_code` = ?
+[DEBUG][2025-09-24 20:22:20,911{yy-MM-dd]][Y.mappers.ProductMapper.selectProductById]==> Parameters: 1(Integer)
+[DEBUG][2025-09-24 20:22:20,926{yy-MM-dd]][Y.mappers.ProductMapper.selectProductById]<==      Total: 1
+[DEBUG][2025-09-24 20:22:20,927{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Resetting autocommit to true on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@5e403b4a]
+[DEBUG][2025-09-24 20:22:20,929{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Closing JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@5e403b4a]
+[DEBUG][2025-09-24 20:32:14,665{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-24 20:32:14,666{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-24 20:32:14,799{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Opening JDBC Connection
+[INFO][2025-09-24 20:32:15,340{yy-MM-dd]][com.alibaba.druid.pool.DruidDataSource]{dataSource-1} inited
+[DEBUG][2025-09-24 20:32:15,342{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Setting autocommit to false on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@71e693fa]
+[DEBUG][2025-09-24 20:32:15,347{yy-MM-dd]][Y.mappers.ProductMapper.selectAll]==>  Preparing: select product_code,product_name,product_price from order_information.product_information
+[DEBUG][2025-09-24 20:32:15,361{yy-MM-dd]][Y.mappers.ProductMapper.selectAll]==> Parameters: 
+[DEBUG][2025-09-24 20:32:15,374{yy-MM-dd]][Y.mappers.ProductMapper.selectAll]<==      Total: 6
+[DEBUG][2025-09-24 20:32:15,375{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Resetting autocommit to true on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@71e693fa]
+[DEBUG][2025-09-24 20:32:15,376{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Closing JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@71e693fa]
+[DEBUG][2025-09-24 20:32:35,619{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-24 20:32:35,620{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-24 20:32:35,752{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Opening JDBC Connection
+[INFO][2025-09-24 20:32:36,272{yy-MM-dd]][com.alibaba.druid.pool.DruidDataSource]{dataSource-1} inited
+[DEBUG][2025-09-24 20:32:36,275{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Setting autocommit to false on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@4f6f416f]
+[DEBUG][2025-09-24 20:32:36,278{yy-MM-dd]][Y.mappers.ProductMapper.selectAll]==>  Preparing: select product_code,product_name,product_price from order_information.product_information order by ?
+[DEBUG][2025-09-24 20:32:36,293{yy-MM-dd]][Y.mappers.ProductMapper.selectAll]==> Parameters: desc(String)
+[DEBUG][2025-09-24 20:32:36,305{yy-MM-dd]][Y.mappers.ProductMapper.selectAll]<==      Total: 6
+[DEBUG][2025-09-24 20:32:36,307{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Resetting autocommit to true on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@4f6f416f]
+[DEBUG][2025-09-24 20:32:36,308{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Closing JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@4f6f416f]
+[DEBUG][2025-09-24 20:33:13,145{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-24 20:33:13,145{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-24 20:33:13,290{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Opening JDBC Connection
+[INFO][2025-09-24 20:33:13,802{yy-MM-dd]][com.alibaba.druid.pool.DruidDataSource]{dataSource-1} inited
+[DEBUG][2025-09-24 20:33:13,804{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Setting autocommit to false on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@3b8f0a79]
+[DEBUG][2025-09-24 20:33:13,808{yy-MM-dd]][Y.mappers.ProductMapper.selectAll]==>  Preparing: select product_code,product_name,product_price from order_information.product_information order by `product_code` ?
+[DEBUG][2025-09-24 20:33:13,824{yy-MM-dd]][Y.mappers.ProductMapper.selectAll]==> Parameters: desc(String)
+[DEBUG][2025-09-24 20:36:15,869{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-24 20:36:15,870{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-24 20:36:16,056{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Opening JDBC Connection
+[INFO][2025-09-24 20:36:16,619{yy-MM-dd]][com.alibaba.druid.pool.DruidDataSource]{dataSource-1} inited
+[DEBUG][2025-09-24 20:36:16,622{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Setting autocommit to false on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@3b8f0a79]
+[DEBUG][2025-09-24 20:36:16,626{yy-MM-dd]][Y.mappers.ProductMapper.selectAll]==>  Preparing: select product_code,product_name,product_price from order_information.product_information order by `product_code` ?
+[DEBUG][2025-09-24 20:36:16,641{yy-MM-dd]][Y.mappers.ProductMapper.selectAll]==> Parameters: desc(String)
+[DEBUG][2025-09-24 20:37:48,840{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-24 20:37:48,841{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-24 20:37:48,992{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Opening JDBC Connection
+[INFO][2025-09-24 20:37:49,568{yy-MM-dd]][com.alibaba.druid.pool.DruidDataSource]{dataSource-1} inited
+[DEBUG][2025-09-24 20:37:49,571{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Setting autocommit to false on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@3eb77ea8]
+[DEBUG][2025-09-24 20:37:49,575{yy-MM-dd]][Y.mappers.ProductMapper.selectAll]==>  Preparing: select product_code,product_name,product_price from order_information.product_information order by `product_code` desc
+[DEBUG][2025-09-24 20:37:49,591{yy-MM-dd]][Y.mappers.ProductMapper.selectAll]==> Parameters: 
+[DEBUG][2025-09-24 20:37:49,609{yy-MM-dd]][Y.mappers.ProductMapper.selectAll]<==      Total: 6
+[DEBUG][2025-09-24 20:37:49,612{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Resetting autocommit to true on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@3eb77ea8]
+[DEBUG][2025-09-24 20:37:49,613{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Closing JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@3eb77ea8]
+[DEBUG][2025-09-24 20:39:14,639{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-24 20:39:14,640{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-24 20:39:14,755{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Opening JDBC Connection
+[INFO][2025-09-24 20:39:15,290{yy-MM-dd]][com.alibaba.druid.pool.DruidDataSource]{dataSource-1} inited
+[DEBUG][2025-09-24 20:39:15,293{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Setting autocommit to false on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@662706a7]
+[DEBUG][2025-09-24 20:39:15,297{yy-MM-dd]][Y.mappers.ProductMapper.selectProductById]==>  Preparing: select `product_code`,`product_name`,`product_price` from `order_information`.`product_information` where `product_code` = ?
+[DEBUG][2025-09-24 20:39:15,314{yy-MM-dd]][Y.mappers.ProductMapper.selectProductById]==> Parameters: 0(Integer)
+[DEBUG][2025-09-24 20:39:15,326{yy-MM-dd]][Y.mappers.ProductMapper.selectProductById]<==      Total: 0
+[DEBUG][2025-09-24 20:39:15,329{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Resetting autocommit to true on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@662706a7]
+[DEBUG][2025-09-24 20:39:15,329{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Closing JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@662706a7]
+[DEBUG][2025-09-24 20:47:24,691{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-24 20:47:24,692{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-24 20:47:24,805{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Opening JDBC Connection
+[INFO][2025-09-24 20:47:25,365{yy-MM-dd]][com.alibaba.druid.pool.DruidDataSource]{dataSource-1} inited
+[DEBUG][2025-09-24 20:47:25,369{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Setting autocommit to false on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@5e403b4a]
+[DEBUG][2025-09-24 20:47:25,372{yy-MM-dd]][Y.mappers.ProductMapper.insertProduct]==>  Preparing: insert into `product_code`,`product_name`,`product_price` values (?,?,?)
+[DEBUG][2025-09-24 20:48:50,468{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-24 20:48:50,469{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-24 20:48:50,588{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Opening JDBC Connection
+[INFO][2025-09-24 20:48:51,117{yy-MM-dd]][com.alibaba.druid.pool.DruidDataSource]{dataSource-1} inited
+[DEBUG][2025-09-24 20:48:51,119{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Setting autocommit to false on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@2931522b]
+[DEBUG][2025-09-24 20:48:51,124{yy-MM-dd]][Y.mappers.ProductMapper.insertProduct]==>  Preparing: insert into `product_code`,`product_name`,`product_price` values (?,?,?)
+[DEBUG][2025-09-24 20:48:51,139{yy-MM-dd]][Y.mappers.ProductMapper.insertProduct]==> Parameters: 100(Integer), 钥匙扣(String), 100.0(Double)
+[DEBUG][2025-09-24 20:50:26,971{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-24 20:50:26,973{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-24 20:50:27,121{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Opening JDBC Connection
+[INFO][2025-09-24 20:50:27,721{yy-MM-dd]][com.alibaba.druid.pool.DruidDataSource]{dataSource-1} inited
+[DEBUG][2025-09-24 20:50:27,723{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Setting autocommit to false on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@5e403b4a]
+[DEBUG][2025-09-24 20:50:27,727{yy-MM-dd]][Y.mappers.ProductMapper.insertProduct]==>  Preparing: insert into `order_information`.`product_information`(`product_code`,`product_name`,`product_price`) values (?,?,?)
+[DEBUG][2025-09-24 20:50:27,742{yy-MM-dd]][Y.mappers.ProductMapper.insertProduct]==> Parameters: 100(Integer), 钥匙扣(String), 100.0(Double)
+[DEBUG][2025-09-24 20:50:27,765{yy-MM-dd]][Y.mappers.ProductMapper.insertProduct]<==    Updates: 1
+[DEBUG][2025-09-24 20:50:27,765{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Committing JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@5e403b4a]
+[DEBUG][2025-09-24 20:50:27,771{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Resetting autocommit to true on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@5e403b4a]
+[DEBUG][2025-09-24 20:50:27,772{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Closing JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@5e403b4a]
+[DEBUG][2025-09-24 20:50:58,928{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-24 20:50:58,929{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-24 20:50:59,044{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Opening JDBC Connection
+[INFO][2025-09-24 20:50:59,601{yy-MM-dd]][com.alibaba.druid.pool.DruidDataSource]{dataSource-1} inited
+[DEBUG][2025-09-24 20:50:59,603{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Setting autocommit to false on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@198d6542]
+[DEBUG][2025-09-24 20:50:59,607{yy-MM-dd]][Y.mappers.ProductMapper.insertProduct]==>  Preparing: insert into `order_information`.`product_information`(`product_code`,`product_name`,`product_price`) values (?,?,?)
+[DEBUG][2025-09-24 20:50:59,622{yy-MM-dd]][Y.mappers.ProductMapper.insertProduct]==> Parameters: 99(Integer), 计算机(String), 100.0(Double)
+[DEBUG][2025-09-24 20:50:59,627{yy-MM-dd]][Y.mappers.ProductMapper.insertProduct]<==    Updates: 1
+[DEBUG][2025-09-24 20:50:59,627{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Committing JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@198d6542]
+[DEBUG][2025-09-24 20:50:59,630{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Resetting autocommit to true on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@198d6542]
+[DEBUG][2025-09-24 20:50:59,630{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Closing JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@198d6542]
+[DEBUG][2025-09-24 21:28:22,734{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-24 21:28:22,735{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-24 21:28:22,855{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Opening JDBC Connection
+[INFO][2025-09-24 21:28:23,407{yy-MM-dd]][com.alibaba.druid.pool.DruidDataSource]{dataSource-1} inited
+[DEBUG][2025-09-24 21:28:23,409{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Setting autocommit to false on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@5e403b4a]
+[DEBUG][2025-09-24 21:28:23,413{yy-MM-dd]][Y.mappers.ProductMapper.insertProduct]==>  Preparing: insert into `order_information`.`product_information`(`product_code`,`product_name`,`product_price`) select ?,?,? from dual where not exists (select 1 from `order_information`.`product_information` where `product_code`=?
+[DEBUG][2025-09-24 21:28:42,966{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-24 21:28:42,967{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-24 21:28:43,091{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Opening JDBC Connection
+[INFO][2025-09-24 21:28:43,646{yy-MM-dd]][com.alibaba.druid.pool.DruidDataSource]{dataSource-1} inited
+[DEBUG][2025-09-24 21:28:43,648{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Setting autocommit to false on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@5e403b4a]
+[DEBUG][2025-09-24 21:28:43,652{yy-MM-dd]][Y.mappers.ProductMapper.insertProduct]==>  Preparing: insert into `order_information`.`product_information`(`product_code`,`product_name`,`product_price`) select ?,?,? from dual where not exists (select 1 from `order_information`.`product_information` where `product_code`=?
+[DEBUG][2025-09-24 21:28:43,667{yy-MM-dd]][Y.mappers.ProductMapper.insertProduct]==> Parameters: 99(Integer), 计算机(String), 100.0(Double), 99(Integer)
+[DEBUG][2025-09-24 21:30:23,379{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-24 21:30:23,380{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-24 21:30:23,507{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Opening JDBC Connection
+[INFO][2025-09-24 21:30:24,023{yy-MM-dd]][com.alibaba.druid.pool.DruidDataSource]{dataSource-1} inited
+[DEBUG][2025-09-24 21:30:24,025{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Setting autocommit to false on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@5e403b4a]
+[DEBUG][2025-09-24 21:30:24,028{yy-MM-dd]][Y.mappers.ProductMapper.insertProduct]==>  Preparing: insert into `order_information`.`product_information`(`product_code`,`product_name`,`product_price`) select ?,?,? from dual where not exists (select 1 from `order_information`.`product_information` where `product_code`=?)
+[DEBUG][2025-09-24 21:30:24,044{yy-MM-dd]][Y.mappers.ProductMapper.insertProduct]==> Parameters: 99(Integer), 计算机(String), 100.0(Double), 99(Integer)
+[DEBUG][2025-09-24 21:30:24,052{yy-MM-dd]][Y.mappers.ProductMapper.insertProduct]<==    Updates: 0
+[DEBUG][2025-09-24 21:30:24,052{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Committing JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@5e403b4a]
+[DEBUG][2025-09-24 21:30:24,053{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Resetting autocommit to true on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@5e403b4a]
+[DEBUG][2025-09-24 21:30:24,053{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Closing JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@5e403b4a]
+[DEBUG][2025-09-24 21:30:45,841{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-24 21:30:45,842{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-24 21:30:45,954{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Opening JDBC Connection
+[INFO][2025-09-24 21:30:46,479{yy-MM-dd]][com.alibaba.druid.pool.DruidDataSource]{dataSource-1} inited
+[DEBUG][2025-09-24 21:30:46,481{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Setting autocommit to false on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@5e403b4a]
+[DEBUG][2025-09-24 21:30:46,484{yy-MM-dd]][Y.mappers.ProductMapper.insertProduct]==>  Preparing: insert into `order_information`.`product_information`(`product_code`,`product_name`,`product_price`) select ?,?,? from dual where not exists (select 1 from `order_information`.`product_information` where `product_code`=?)
+[DEBUG][2025-09-24 21:30:46,498{yy-MM-dd]][Y.mappers.ProductMapper.insertProduct]==> Parameters: 88(Integer), 手机(String), 100.0(Double), 88(Integer)
+[DEBUG][2025-09-24 21:30:46,501{yy-MM-dd]][Y.mappers.ProductMapper.insertProduct]<==    Updates: 1
+[DEBUG][2025-09-24 21:30:46,501{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Committing JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@5e403b4a]
+[DEBUG][2025-09-24 21:30:46,503{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Resetting autocommit to true on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@5e403b4a]
+[DEBUG][2025-09-24 21:30:46,504{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Closing JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@5e403b4a]
+[DEBUG][2025-09-24 21:40:02,924{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-24 21:40:02,925{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-24 21:40:03,040{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Opening JDBC Connection
+[INFO][2025-09-24 21:40:03,612{yy-MM-dd]][com.alibaba.druid.pool.DruidDataSource]{dataSource-1} inited
+[DEBUG][2025-09-24 21:40:03,614{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Setting autocommit to false on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@7674b62c]
+[DEBUG][2025-09-24 21:40:03,619{yy-MM-dd]][Y.mappers.ProductMapper.deleteProduct]==>  Preparing: delete from `order_information`.`product_information` where `product_code`=?
+[DEBUG][2025-09-24 21:40:03,634{yy-MM-dd]][Y.mappers.ProductMapper.deleteProduct]==> Parameters: 88(Integer)
+[DEBUG][2025-09-24 21:40:03,641{yy-MM-dd]][Y.mappers.ProductMapper.deleteProduct]<==    Updates: 1
+[DEBUG][2025-09-24 21:40:03,641{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Committing JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@7674b62c]
+[DEBUG][2025-09-24 21:40:03,643{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Resetting autocommit to true on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@7674b62c]
+[DEBUG][2025-09-24 21:40:03,644{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Closing JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@7674b62c]
+[DEBUG][2025-09-24 21:53:11,313{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-24 21:53:11,314{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-24 21:53:11,453{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Opening JDBC Connection
+[INFO][2025-09-24 21:53:11,983{yy-MM-dd]][com.alibaba.druid.pool.DruidDataSource]{dataSource-1} inited
+[DEBUG][2025-09-24 21:53:11,986{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Setting autocommit to false on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@3e74829]
+[DEBUG][2025-09-24 21:53:11,990{yy-MM-dd]][Y.mappers.ProductMapper.updateProduct]==>  Preparing: update `order_information`.`product_information` set set `product_name`=?, `product_price`=? where `product_code`=?
+[DEBUG][2025-09-24 21:53:12,005{yy-MM-dd]][Y.mappers.ProductMapper.updateProduct]==> Parameters: 电脑(String), 200.0(Double), 88(Integer)
+[DEBUG][2025-09-24 21:53:30,057{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-24 21:53:30,058{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-24 21:53:30,200{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Opening JDBC Connection
+[INFO][2025-09-24 21:53:30,735{yy-MM-dd]][com.alibaba.druid.pool.DruidDataSource]{dataSource-1} inited
+[DEBUG][2025-09-24 21:53:30,737{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Setting autocommit to false on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@3e74829]
+[DEBUG][2025-09-24 21:53:30,742{yy-MM-dd]][Y.mappers.ProductMapper.updateProduct]==>  Preparing: update `order_information`.`product_information` set `product_name`=?, `product_price`=? where `product_code`=?
+[DEBUG][2025-09-24 21:53:30,757{yy-MM-dd]][Y.mappers.ProductMapper.updateProduct]==> Parameters: 电脑(String), 200.0(Double), 88(Integer)
+[DEBUG][2025-09-24 21:53:30,760{yy-MM-dd]][Y.mappers.ProductMapper.updateProduct]<==    Updates: 0
+[DEBUG][2025-09-24 21:53:30,760{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Committing JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@3e74829]
+[DEBUG][2025-09-24 21:53:30,761{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Resetting autocommit to true on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@3e74829]
+[DEBUG][2025-09-24 21:53:30,761{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Closing JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@3e74829]
+[DEBUG][2025-09-24 21:53:50,199{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-24 21:53:50,200{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-24 21:53:50,328{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Opening JDBC Connection
+[INFO][2025-09-24 21:53:50,855{yy-MM-dd]][com.alibaba.druid.pool.DruidDataSource]{dataSource-1} inited
+[DEBUG][2025-09-24 21:53:50,857{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Setting autocommit to false on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@3e74829]
+[DEBUG][2025-09-24 21:53:50,862{yy-MM-dd]][Y.mappers.ProductMapper.updateProduct]==>  Preparing: update `order_information`.`product_information` set `product_name`=?, `product_price`=? where `product_code`=?
+[DEBUG][2025-09-24 21:53:50,877{yy-MM-dd]][Y.mappers.ProductMapper.updateProduct]==> Parameters: 电脑(String), 200.0(Double), 99(Integer)
+[DEBUG][2025-09-24 21:53:50,881{yy-MM-dd]][Y.mappers.ProductMapper.updateProduct]<==    Updates: 1
+[DEBUG][2025-09-24 21:53:50,881{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Committing JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@3e74829]
+[DEBUG][2025-09-24 21:53:50,883{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Resetting autocommit to true on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@3e74829]
+[DEBUG][2025-09-24 21:53:50,884{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Closing JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@3e74829]
+[DEBUG][2025-09-24 21:55:06,651{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-24 21:55:06,652{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-24 21:55:06,784{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Opening JDBC Connection
+[INFO][2025-09-24 21:55:07,332{yy-MM-dd]][com.alibaba.druid.pool.DruidDataSource]{dataSource-1} inited
+[DEBUG][2025-09-24 21:55:07,335{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Setting autocommit to false on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@3eb77ea8]
+[DEBUG][2025-09-24 21:55:07,339{yy-MM-dd]][Y.mappers.ProductMapper.updateProduct]==>  Preparing: update `order_information`.`product_information` where `product_code`=?
+[DEBUG][2025-09-24 21:55:07,353{yy-MM-dd]][Y.mappers.ProductMapper.updateProduct]==> Parameters: 99(Integer)
+[DEBUG][2025-09-24 22:03:54,058{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-24 22:03:54,061{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-24 22:03:54,199{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Opening JDBC Connection
+[INFO][2025-09-24 22:03:54,780{yy-MM-dd]][com.alibaba.druid.pool.DruidDataSource]{dataSource-1} inited
+[DEBUG][2025-09-24 22:03:54,783{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Setting autocommit to false on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@60b4beb4]
+[DEBUG][2025-09-24 22:03:54,786{yy-MM-dd]][Y.mappers.ProductMapper.updateProduct]==>  Preparing: select 1 from dual
+[DEBUG][2025-09-24 22:03:54,800{yy-MM-dd]][Y.mappers.ProductMapper.updateProduct]==> Parameters: 
+[DEBUG][2025-09-24 22:03:54,801{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Committing JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@60b4beb4]
+[DEBUG][2025-09-24 22:03:54,801{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Resetting autocommit to true on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@60b4beb4]
+[DEBUG][2025-09-24 22:03:54,802{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Closing JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@60b4beb4]
+[DEBUG][2025-09-25 10:20:04,148{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-25 10:20:04,149{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-25 10:42:33,723{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-25 10:42:33,725{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-25 10:42:33,878{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Opening JDBC Connection
+[INFO][2025-09-25 10:42:34,503{yy-MM-dd]][com.alibaba.druid.pool.DruidDataSource]{dataSource-1} inited
+[DEBUG][2025-09-25 10:42:34,505{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Setting autocommit to false on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@7b8b43c7]
+[DEBUG][2025-09-25 10:42:34,510{yy-MM-dd]][Y.mappers.OrderMapper.selectById]==>  Preparing: select `order_code`,`username`,`order_price`,`order_date` from `order_information`.`order` where `order_code`=1
+[DEBUG][2025-09-25 10:42:34,530{yy-MM-dd]][Y.mappers.OrderMapper.selectById]==> Parameters: 
+[DEBUG][2025-09-25 10:43:05,342{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-25 10:43:05,343{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-25 10:43:05,468{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Opening JDBC Connection
+[INFO][2025-09-25 10:43:06,034{yy-MM-dd]][com.alibaba.druid.pool.DruidDataSource]{dataSource-1} inited
+[DEBUG][2025-09-25 10:43:06,037{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Setting autocommit to false on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@3eb77ea8]
+[DEBUG][2025-09-25 10:43:06,042{yy-MM-dd]][Y.mappers.OrderMapper.selectById]==>  Preparing: select `order_code`,`username`,`order_price`,`order_date` from `order_information`.`order` where `order_code`=2
+[DEBUG][2025-09-25 10:43:06,056{yy-MM-dd]][Y.mappers.OrderMapper.selectById]==> Parameters: 
+[DEBUG][2025-09-25 10:44:13,518{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-25 10:44:13,520{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-25 10:44:13,665{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Opening JDBC Connection
+[INFO][2025-09-25 10:44:14,222{yy-MM-dd]][com.alibaba.druid.pool.DruidDataSource]{dataSource-1} inited
+[DEBUG][2025-09-25 10:44:14,225{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Setting autocommit to false on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@71e693fa]
+[DEBUG][2025-09-25 10:44:14,229{yy-MM-dd]][Y.mappers.OrderMapper.selectById]==>  Preparing: select `order_code`,`username`,`order_price`,`order_date` from `order_information`.`order` where `order_code`=2
+[DEBUG][2025-09-25 10:44:14,244{yy-MM-dd]][Y.mappers.OrderMapper.selectById]==> Parameters: 
+[DEBUG][2025-09-25 10:48:15,713{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-25 10:48:15,714{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-25 10:48:15,842{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Opening JDBC Connection
+[INFO][2025-09-25 10:48:16,383{yy-MM-dd]][com.alibaba.druid.pool.DruidDataSource]{dataSource-1} inited
+[DEBUG][2025-09-25 10:48:16,386{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Setting autocommit to false on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@7b8b43c7]
+[DEBUG][2025-09-25 10:48:16,391{yy-MM-dd]][Y.mappers.OrderMapper.selectById]==>  Preparing: select `order_code`,`username`,`order_price`,`order_date` from `order_information`.`order` where `order_code`=2
+[DEBUG][2025-09-25 10:48:16,403{yy-MM-dd]][Y.mappers.OrderMapper.selectById]==> Parameters: 
+[DEBUG][2025-09-25 10:53:02,417{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-25 10:53:02,419{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-25 10:53:02,553{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Opening JDBC Connection
+[INFO][2025-09-25 10:53:03,107{yy-MM-dd]][com.alibaba.druid.pool.DruidDataSource]{dataSource-1} inited
+[DEBUG][2025-09-25 10:53:03,109{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Setting autocommit to false on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@2474f125]
+[DEBUG][2025-09-25 10:53:03,114{yy-MM-dd]][Y.mappers.OrderMapper.selectAll]==>  Preparing: select `order_code`,`username`,`order_price`,`order_date` from order_information.order
+[DEBUG][2025-09-25 10:53:03,130{yy-MM-dd]][Y.mappers.OrderMapper.selectAll]==> Parameters: 
+[DEBUG][2025-09-25 10:58:17,542{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-25 10:58:17,543{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-25 10:58:17,663{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Opening JDBC Connection
+[INFO][2025-09-25 10:58:18,222{yy-MM-dd]][com.alibaba.druid.pool.DruidDataSource]{dataSource-1} inited
+[DEBUG][2025-09-25 10:58:18,225{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Setting autocommit to false on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@6cb6decd]
+[DEBUG][2025-09-25 10:58:18,229{yy-MM-dd]][Y.mappers.OrderMapper.selectAll]==>  Preparing: select `order_code`,`username`,`order_price`,`order_date` from `order_information`.`order`
+[DEBUG][2025-09-25 10:58:18,243{yy-MM-dd]][Y.mappers.OrderMapper.selectAll]==> Parameters: 
+[DEBUG][2025-09-25 11:00:16,229{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-25 11:00:16,230{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-25 11:00:16,346{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Opening JDBC Connection
+[INFO][2025-09-25 11:00:16,880{yy-MM-dd]][com.alibaba.druid.pool.DruidDataSource]{dataSource-1} inited
+[DEBUG][2025-09-25 11:00:16,883{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Setting autocommit to false on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@3e6f3f28]
+[DEBUG][2025-09-25 11:00:16,887{yy-MM-dd]][Y.mappers.OrderMapper.selectAll]==>  Preparing: select `order_code`,`username`,`order_price`,`order_date` from `order_information`.`order`
+[DEBUG][2025-09-25 11:00:16,900{yy-MM-dd]][Y.mappers.OrderMapper.selectAll]==> Parameters: 
+[DEBUG][2025-09-25 11:00:34,001{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-25 11:00:34,002{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-25 11:00:34,128{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Opening JDBC Connection
+[INFO][2025-09-25 11:00:34,697{yy-MM-dd]][com.alibaba.druid.pool.DruidDataSource]{dataSource-1} inited
+[DEBUG][2025-09-25 11:00:34,699{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Setting autocommit to false on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@30bce90b]
+[DEBUG][2025-09-25 11:00:34,704{yy-MM-dd]][Y.mappers.OrderMapper.selectAll]==>  Preparing: select `order_code`,`user_name`,`order_price`,`order_date` from `order_information`.`order`
+[DEBUG][2025-09-25 11:00:34,718{yy-MM-dd]][Y.mappers.OrderMapper.selectAll]==> Parameters: 
+[DEBUG][2025-09-25 11:00:58,505{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-25 11:00:58,506{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-25 11:00:58,627{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Opening JDBC Connection
+[INFO][2025-09-25 11:00:59,154{yy-MM-dd]][com.alibaba.druid.pool.DruidDataSource]{dataSource-1} inited
+[DEBUG][2025-09-25 11:00:59,157{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Setting autocommit to false on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@c7045b9]
+[DEBUG][2025-09-25 11:00:59,161{yy-MM-dd]][Y.mappers.OrderMapper.selectAll]==>  Preparing: select `order_code`,`user_name`,`order_price`,`order_date` from `order_information`.`order`
+[DEBUG][2025-09-25 11:00:59,176{yy-MM-dd]][Y.mappers.OrderMapper.selectAll]==> Parameters: 
+[DEBUG][2025-09-25 11:01:36,182{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-25 11:01:36,184{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-25 11:01:36,299{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Opening JDBC Connection
+[INFO][2025-09-25 11:01:36,843{yy-MM-dd]][com.alibaba.druid.pool.DruidDataSource]{dataSource-1} inited
+[DEBUG][2025-09-25 11:01:36,847{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Setting autocommit to false on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@c7045b9]
+[DEBUG][2025-09-25 11:01:36,850{yy-MM-dd]][Y.mappers.OrderMapper.selectAll]==>  Preparing: select `order_code`,`user_name`,`order_price`,`order_date` from `order_information`.`order`
+[DEBUG][2025-09-25 11:01:36,866{yy-MM-dd]][Y.mappers.OrderMapper.selectAll]==> Parameters: 
+[DEBUG][2025-09-25 11:04:20,783{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-25 11:04:20,784{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-25 11:04:20,896{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Opening JDBC Connection
+[INFO][2025-09-25 11:04:21,456{yy-MM-dd]][com.alibaba.druid.pool.DruidDataSource]{dataSource-1} inited
+[DEBUG][2025-09-25 11:04:21,459{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Setting autocommit to false on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@30bce90b]
+[DEBUG][2025-09-25 11:04:21,464{yy-MM-dd]][Y.mappers.OrderMapper.selectAll]==>  Preparing: select `order_code`,`user_name`,`order_price`,`order_date` from `order_information`.`order`
+[DEBUG][2025-09-25 11:04:21,478{yy-MM-dd]][Y.mappers.OrderMapper.selectAll]==> Parameters: 
+[DEBUG][2025-09-25 11:04:30,284{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-25 11:04:30,285{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-25 11:04:30,440{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Opening JDBC Connection
+[INFO][2025-09-25 11:04:30,973{yy-MM-dd]][com.alibaba.druid.pool.DruidDataSource]{dataSource-1} inited
+[DEBUG][2025-09-25 11:04:30,975{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Setting autocommit to false on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@225129c]
+[DEBUG][2025-09-25 11:04:30,980{yy-MM-dd]][Y.mappers.ProductMapper.selectAll]==>  Preparing: select product_code,product_name,product_price from order_information.product_information order by `product_code` desc
+[DEBUG][2025-09-25 11:04:30,993{yy-MM-dd]][Y.mappers.ProductMapper.selectAll]==> Parameters: 
+[DEBUG][2025-09-25 11:04:31,004{yy-MM-dd]][Y.mappers.ProductMapper.selectAll]<==      Total: 8
+[DEBUG][2025-09-25 11:04:31,005{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Resetting autocommit to true on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@225129c]
+[DEBUG][2025-09-25 11:04:31,006{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Closing JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@225129c]
+[DEBUG][2025-09-25 11:04:52,057{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-25 11:04:52,057{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-25 11:04:52,182{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Opening JDBC Connection
+[INFO][2025-09-25 11:04:52,734{yy-MM-dd]][com.alibaba.druid.pool.DruidDataSource]{dataSource-1} inited
+[DEBUG][2025-09-25 11:04:52,736{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Setting autocommit to false on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@30bce90b]
+[DEBUG][2025-09-25 11:04:52,741{yy-MM-dd]][Y.mappers.OrderMapper.selectAll]==>  Preparing: select `order_code`,`user_name`,`order_price`,`order_date` from `order_information`.`order`
+[DEBUG][2025-09-25 11:04:52,759{yy-MM-dd]][Y.mappers.OrderMapper.selectAll]==> Parameters: 
+[DEBUG][2025-09-25 11:07:10,652{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-25 11:07:10,654{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-25 11:07:10,786{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Opening JDBC Connection
+[INFO][2025-09-25 11:07:11,327{yy-MM-dd]][com.alibaba.druid.pool.DruidDataSource]{dataSource-1} inited
+[DEBUG][2025-09-25 11:07:11,330{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Setting autocommit to false on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@71e693fa]
+[DEBUG][2025-09-25 11:07:11,334{yy-MM-dd]][Y.mappers.OrderMapper.selectById]==>  Preparing: select * from `order_information`.`order` where `order_code`=2
+[DEBUG][2025-09-25 11:07:11,348{yy-MM-dd]][Y.mappers.OrderMapper.selectById]==> Parameters: 
+[DEBUG][2025-09-25 11:07:11,361{yy-MM-dd]][Y.mappers.OrderMapper.selectById]<==      Total: 1
+[DEBUG][2025-09-25 11:07:11,363{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Resetting autocommit to true on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@71e693fa]
+[DEBUG][2025-09-25 11:07:11,364{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Closing JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@71e693fa]
+[DEBUG][2025-09-25 11:08:18,201{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-25 11:08:18,202{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-25 11:08:18,342{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Opening JDBC Connection
+[INFO][2025-09-25 11:08:18,856{yy-MM-dd]][com.alibaba.druid.pool.DruidDataSource]{dataSource-1} inited
+[DEBUG][2025-09-25 11:08:18,858{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Setting autocommit to false on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@44c73c26]
+[DEBUG][2025-09-25 11:08:18,862{yy-MM-dd]][Y.mappers.OrderMapper.selectById]==>  Preparing: select `order_code`,`user_name`,`order_price`,`order_date` from `order_information`.`order` where `order_code`=2
+[DEBUG][2025-09-25 11:08:18,876{yy-MM-dd]][Y.mappers.OrderMapper.selectById]==> Parameters: 
+[DEBUG][2025-09-25 11:10:43,562{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-25 11:10:43,563{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-25 11:10:43,699{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Opening JDBC Connection
+[INFO][2025-09-25 11:10:44,248{yy-MM-dd]][com.alibaba.druid.pool.DruidDataSource]{dataSource-1} inited
+[DEBUG][2025-09-25 11:10:44,250{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Setting autocommit to false on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@71e693fa]
+[DEBUG][2025-09-25 11:10:44,255{yy-MM-dd]][Y.mappers.OrderMapper.selectById]==>  Preparing: select `order_code`,`user_name`,`order_price`,`order_date` from `order_information`.`order` where `order_code`=2
+[DEBUG][2025-09-25 11:10:44,269{yy-MM-dd]][Y.mappers.OrderMapper.selectById]==> Parameters: 
+[DEBUG][2025-09-25 11:10:44,282{yy-MM-dd]][Y.mappers.OrderMapper.selectById]<==      Total: 1
+[DEBUG][2025-09-25 11:10:44,284{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Resetting autocommit to true on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@71e693fa]
+[DEBUG][2025-09-25 11:10:44,285{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Closing JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@71e693fa]
+[DEBUG][2025-09-25 11:10:56,957{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-25 11:10:56,958{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-25 11:10:57,081{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Opening JDBC Connection
+[INFO][2025-09-25 11:10:57,638{yy-MM-dd]][com.alibaba.druid.pool.DruidDataSource]{dataSource-1} inited
+[DEBUG][2025-09-25 11:10:57,640{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Setting autocommit to false on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@3eb77ea8]
+[DEBUG][2025-09-25 11:10:57,644{yy-MM-dd]][Y.mappers.OrderMapper.selectById]==>  Preparing: select `order_code`,`user_name`,`order_price`,`order_date` from `order_information`.`order` where `order_code`=1
+[DEBUG][2025-09-25 11:10:57,660{yy-MM-dd]][Y.mappers.OrderMapper.selectById]==> Parameters: 
+[DEBUG][2025-09-25 11:10:57,673{yy-MM-dd]][Y.mappers.OrderMapper.selectById]<==      Total: 1
+[DEBUG][2025-09-25 11:10:57,674{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Resetting autocommit to true on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@3eb77ea8]
+[DEBUG][2025-09-25 11:10:57,675{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Closing JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@3eb77ea8]
+[DEBUG][2025-09-25 11:13:03,116{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-25 11:13:03,117{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-25 11:13:03,255{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Opening JDBC Connection
+[INFO][2025-09-25 11:13:03,787{yy-MM-dd]][com.alibaba.druid.pool.DruidDataSource]{dataSource-1} inited
+[DEBUG][2025-09-25 11:13:03,789{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Setting autocommit to false on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@6cb6decd]
+[DEBUG][2025-09-25 11:13:03,793{yy-MM-dd]][Y.mappers.OrderMapper.selectAll]==>  Preparing: select `order_code`,`user_name`,`order_price`,`order_date` from `order_information`.`order`
+[DEBUG][2025-09-25 11:13:03,808{yy-MM-dd]][Y.mappers.OrderMapper.selectAll]==> Parameters: 
+[DEBUG][2025-09-25 11:13:03,824{yy-MM-dd]][Y.mappers.OrderMapper.selectAll]<==      Total: 22
+[DEBUG][2025-09-25 11:13:03,826{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Resetting autocommit to true on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@6cb6decd]
+[DEBUG][2025-09-25 11:13:03,827{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Closing JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@6cb6decd]
+[DEBUG][2025-09-25 11:14:58,636{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-25 11:14:58,637{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-25 11:14:58,767{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Opening JDBC Connection
+[INFO][2025-09-25 11:14:59,319{yy-MM-dd]][com.alibaba.druid.pool.DruidDataSource]{dataSource-1} inited
+[DEBUG][2025-09-25 11:14:59,321{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Setting autocommit to false on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@3eb77ea8]
+[DEBUG][2025-09-25 11:14:59,326{yy-MM-dd]][Y.mappers.OrderMapper.selectById]==>  Preparing: select `order_code`,`user_name`,`order_price`,`order_date` from `order_information`.`order` where `order_code`=6
+[DEBUG][2025-09-25 11:14:59,340{yy-MM-dd]][Y.mappers.OrderMapper.selectById]==> Parameters: 
+[DEBUG][2025-09-25 11:14:59,350{yy-MM-dd]][Y.mappers.OrderMapper.selectById]<==      Total: 0
+[DEBUG][2025-09-25 11:14:59,351{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Resetting autocommit to true on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@3eb77ea8]
+[DEBUG][2025-09-25 11:14:59,352{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Closing JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@3eb77ea8]
+[DEBUG][2025-09-25 11:17:12,212{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-25 11:17:12,213{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-25 11:17:12,351{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Opening JDBC Connection
+[INFO][2025-09-25 11:17:12,893{yy-MM-dd]][com.alibaba.druid.pool.DruidDataSource]{dataSource-1} inited
+[DEBUG][2025-09-25 11:17:12,896{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Setting autocommit to false on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@2141a12]
+[DEBUG][2025-09-25 11:17:12,900{yy-MM-dd]][Y.mappers.OrderMapper.selectAll]==>  Preparing: select `order_code`,`user_name`,`order_price`,`order_date` from `order_information`.`order` order by `order_code` desc
+[DEBUG][2025-09-25 11:17:12,917{yy-MM-dd]][Y.mappers.OrderMapper.selectAll]==> Parameters: 
+[DEBUG][2025-09-25 11:17:12,935{yy-MM-dd]][Y.mappers.OrderMapper.selectAll]<==      Total: 22
+[DEBUG][2025-09-25 11:17:12,937{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Resetting autocommit to true on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@2141a12]
+[DEBUG][2025-09-25 11:17:12,938{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Closing JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@2141a12]
+[DEBUG][2025-09-25 11:25:32,978{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-25 11:25:32,979{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-25 11:25:33,107{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Opening JDBC Connection
+[INFO][2025-09-25 11:25:33,697{yy-MM-dd]][com.alibaba.druid.pool.DruidDataSource]{dataSource-1} inited
+[DEBUG][2025-09-25 11:25:33,699{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Setting autocommit to false on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@68f4865]
+[DEBUG][2025-09-25 11:25:33,703{yy-MM-dd]][Y.mappers.OrderMapper.insertOrder]==>  Preparing: insert into `order_information`.`order`(`order_code`,`user_name`,`order_price`,`order_date`) select ?,?,?,? from dual where not exists (select 1 from `order_information`.`order` where `order_code`=?)
+[DEBUG][2025-09-25 11:26:39,971{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-25 11:26:39,973{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-25 11:26:40,137{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Opening JDBC Connection
+[INFO][2025-09-25 11:26:40,728{yy-MM-dd]][com.alibaba.druid.pool.DruidDataSource]{dataSource-1} inited
+[DEBUG][2025-09-25 11:26:40,731{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Setting autocommit to false on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@39d9314d]
+[DEBUG][2025-09-25 11:26:40,736{yy-MM-dd]][Y.mappers.OrderMapper.insertOrder]==>  Preparing: insert into `order_information`.`order`(`order_code`,`user_name`,`order_price`,`order_date`) select ?,?,?,? from dual where not exists (select 1 from `order_information`.`order` where `order_code`=?)
+[DEBUG][2025-09-25 11:26:40,753{yy-MM-dd]][Y.mappers.OrderMapper.insertOrder]==> Parameters: 123456(Integer), Tom(String), 100.0(Double), 2025-09-25T11:26:40.129(LocalDateTime), 123456(Integer)
+[DEBUG][2025-09-25 11:26:40,775{yy-MM-dd]][Y.mappers.OrderMapper.insertOrder]<==    Updates: 1
+[DEBUG][2025-09-25 11:26:40,775{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Rolling back JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@39d9314d]
+[DEBUG][2025-09-25 11:26:40,777{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Resetting autocommit to true on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@39d9314d]
+[DEBUG][2025-09-25 11:26:40,778{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Closing JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@39d9314d]
+[DEBUG][2025-09-25 11:27:23,946{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-25 11:27:23,947{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-25 11:27:24,079{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Opening JDBC Connection
+[INFO][2025-09-25 11:27:24,616{yy-MM-dd]][com.alibaba.druid.pool.DruidDataSource]{dataSource-1} inited
+[DEBUG][2025-09-25 11:27:24,618{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Setting autocommit to false on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@7357a011]
+[DEBUG][2025-09-25 11:27:24,622{yy-MM-dd]][Y.mappers.OrderMapper.insertOrder]==>  Preparing: insert into `order_information`.`order`(`order_code`,`user_name`,`order_price`,`order_date`) select ?,?,?,? from dual where not exists (select 1 from `order_information`.`order` where `order_code`=?)
+[DEBUG][2025-09-25 11:27:24,639{yy-MM-dd]][Y.mappers.OrderMapper.insertOrder]==> Parameters: 7(Integer), Tom(String), 100.0(Double), 2025-09-25T11:27:24.071(LocalDateTime), 7(Integer)
+[DEBUG][2025-09-25 11:27:24,649{yy-MM-dd]][Y.mappers.OrderMapper.insertOrder]<==    Updates: 0
+[DEBUG][2025-09-25 11:27:24,649{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Rolling back JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@7357a011]
+[DEBUG][2025-09-25 11:27:24,650{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Resetting autocommit to true on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@7357a011]
+[DEBUG][2025-09-25 11:27:24,650{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Closing JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@7357a011]
+[DEBUG][2025-09-25 11:27:39,374{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-25 11:27:39,375{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-25 11:27:39,501{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Opening JDBC Connection
+[INFO][2025-09-25 11:27:40,059{yy-MM-dd]][com.alibaba.druid.pool.DruidDataSource]{dataSource-1} inited
+[DEBUG][2025-09-25 11:27:40,061{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Setting autocommit to false on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@68f4865]
+[DEBUG][2025-09-25 11:27:40,065{yy-MM-dd]][Y.mappers.OrderMapper.insertOrder]==>  Preparing: insert into `order_information`.`order`(`order_code`,`user_name`,`order_price`,`order_date`) select ?,?,?,? from dual where not exists (select 1 from `order_information`.`order` where `order_code`=?)
+[DEBUG][2025-09-25 11:27:40,081{yy-MM-dd]][Y.mappers.OrderMapper.insertOrder]==> Parameters: 28(Integer), Tom(String), 100.0(Double), 2025-09-25T11:27:39.495(LocalDateTime), 28(Integer)
+[DEBUG][2025-09-25 11:27:40,093{yy-MM-dd]][Y.mappers.OrderMapper.insertOrder]<==    Updates: 1
+[DEBUG][2025-09-25 11:27:40,093{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Rolling back JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@68f4865]
+[DEBUG][2025-09-25 11:27:40,095{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Resetting autocommit to true on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@68f4865]
+[DEBUG][2025-09-25 11:27:40,095{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Closing JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@68f4865]
+[DEBUG][2025-09-25 11:29:54,785{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-25 11:29:54,786{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-25 11:29:54,898{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Opening JDBC Connection
+[INFO][2025-09-25 11:29:55,448{yy-MM-dd]][com.alibaba.druid.pool.DruidDataSource]{dataSource-1} inited
+[DEBUG][2025-09-25 11:29:55,450{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Setting autocommit to false on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@45a4b042]
+[DEBUG][2025-09-25 11:29:55,455{yy-MM-dd]][Y.mappers.ProductMapper.insertProduct]==>  Preparing: insert into `order_information`.`product_information`(`product_code`,`product_name`,`product_price`) select ?,?,? from dual where not exists (select 1 from `order_information`.`product_information` where `product_code`=?)
+[DEBUG][2025-09-25 11:29:55,470{yy-MM-dd]][Y.mappers.ProductMapper.insertProduct]==> Parameters: 88(Integer), 手机(String), 100.0(Double), 88(Integer)
+[DEBUG][2025-09-25 11:29:55,475{yy-MM-dd]][Y.mappers.ProductMapper.insertProduct]<==    Updates: 1
+[DEBUG][2025-09-25 11:29:55,475{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Committing JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@45a4b042]
+[DEBUG][2025-09-25 11:29:55,478{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Resetting autocommit to true on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@45a4b042]
+[DEBUG][2025-09-25 11:29:55,478{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Closing JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@45a4b042]
+[DEBUG][2025-09-25 11:30:21,243{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-25 11:30:21,244{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-25 11:30:21,366{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Opening JDBC Connection
+[INFO][2025-09-25 11:30:21,920{yy-MM-dd]][com.alibaba.druid.pool.DruidDataSource]{dataSource-1} inited
+[DEBUG][2025-09-25 11:30:21,923{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Setting autocommit to false on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@7357a011]
+[DEBUG][2025-09-25 11:30:21,927{yy-MM-dd]][Y.mappers.OrderMapper.insertOrder]==>  Preparing: insert into `order_information`.`order`(`order_code`,`user_name`,`order_price`,`order_date`) select ?,?,?,? from dual where not exists (select 1 from `order_information`.`order` where `order_code`=?)
+[DEBUG][2025-09-25 11:30:21,943{yy-MM-dd]][Y.mappers.OrderMapper.insertOrder]==> Parameters: 28(Integer), Tom(String), 100.0(Double), 2025-09-25T11:30:21.360(LocalDateTime), 28(Integer)
+[DEBUG][2025-09-25 11:30:21,952{yy-MM-dd]][Y.mappers.OrderMapper.insertOrder]<==    Updates: 1
+[DEBUG][2025-09-25 11:30:21,952{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Committing JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@7357a011]
+[DEBUG][2025-09-25 11:30:21,956{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Resetting autocommit to true on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@7357a011]
+[DEBUG][2025-09-25 11:30:21,956{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Closing JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@7357a011]
+[DEBUG][2025-09-25 11:30:35,726{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-25 11:30:35,727{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-25 11:30:35,905{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Opening JDBC Connection
+[INFO][2025-09-25 11:30:36,442{yy-MM-dd]][com.alibaba.druid.pool.DruidDataSource]{dataSource-1} inited
+[DEBUG][2025-09-25 11:30:36,443{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Setting autocommit to false on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@3e6f3f28]
+[DEBUG][2025-09-25 11:30:36,447{yy-MM-dd]][Y.mappers.OrderMapper.insertOrder]==>  Preparing: insert into `order_information`.`order`(`order_code`,`user_name`,`order_price`,`order_date`) select ?,?,?,? from dual where not exists (select 1 from `order_information`.`order` where `order_code`=?)
+[DEBUG][2025-09-25 11:30:36,463{yy-MM-dd]][Y.mappers.OrderMapper.insertOrder]==> Parameters: 28(Integer), Tom(String), 100.0(Double), 2025-09-25T11:30:35.897(LocalDateTime), 28(Integer)
+[DEBUG][2025-09-25 11:30:36,473{yy-MM-dd]][Y.mappers.OrderMapper.insertOrder]<==    Updates: 0
+[DEBUG][2025-09-25 11:30:36,473{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Committing JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@3e6f3f28]
+[DEBUG][2025-09-25 11:30:36,473{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Resetting autocommit to true on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@3e6f3f28]
+[DEBUG][2025-09-25 11:30:36,475{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Closing JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@3e6f3f28]
+[DEBUG][2025-09-25 11:30:45,924{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-25 11:30:45,926{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-25 11:30:46,043{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Opening JDBC Connection
+[INFO][2025-09-25 11:30:46,588{yy-MM-dd]][com.alibaba.druid.pool.DruidDataSource]{dataSource-1} inited
+[DEBUG][2025-09-25 11:30:46,590{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Setting autocommit to false on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@3406472c]
+[DEBUG][2025-09-25 11:30:46,595{yy-MM-dd]][Y.mappers.OrderMapper.insertOrder]==>  Preparing: insert into `order_information`.`order`(`order_code`,`user_name`,`order_price`,`order_date`) select ?,?,?,? from dual where not exists (select 1 from `order_information`.`order` where `order_code`=?)
+[DEBUG][2025-09-25 11:30:46,612{yy-MM-dd]][Y.mappers.OrderMapper.insertOrder]==> Parameters: 29(Integer), Tom(String), 100.0(Double), 2025-09-25T11:30:46.037(LocalDateTime), 29(Integer)
+[DEBUG][2025-09-25 11:30:46,623{yy-MM-dd]][Y.mappers.OrderMapper.insertOrder]<==    Updates: 1
+[DEBUG][2025-09-25 11:30:46,623{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Committing JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@3406472c]
+[DEBUG][2025-09-25 11:30:46,626{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Resetting autocommit to true on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@3406472c]
+[DEBUG][2025-09-25 11:30:46,627{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Closing JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@3406472c]
+[DEBUG][2025-09-25 11:31:19,029{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-25 11:31:19,030{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-25 11:31:19,162{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Opening JDBC Connection
+[INFO][2025-09-25 11:31:19,702{yy-MM-dd]][com.alibaba.druid.pool.DruidDataSource]{dataSource-1} inited
+[DEBUG][2025-09-25 11:31:19,704{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Setting autocommit to false on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@68f4865]
+[DEBUG][2025-09-25 11:31:19,708{yy-MM-dd]][Y.mappers.OrderMapper.insertOrder]==>  Preparing: insert into `order_information`.`order`(`order_code`,`user_name`,`order_price`,`order_date`) select ?,?,?,? from dual where not exists (select 1 from `order_information`.`order` where `order_code`=?)
+[DEBUG][2025-09-25 11:31:19,726{yy-MM-dd]][Y.mappers.OrderMapper.insertOrder]==> Parameters: 30(Integer), Tom(String), 100.0(Double), 2025-09-25T11:31:19.154(LocalDateTime), 30(Integer)
+[DEBUG][2025-09-25 11:31:19,737{yy-MM-dd]][Y.mappers.OrderMapper.insertOrder]<==    Updates: 1
+[DEBUG][2025-09-25 11:31:19,737{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Rolling back JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@68f4865]
+[DEBUG][2025-09-25 11:31:19,738{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Resetting autocommit to true on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@68f4865]
+[DEBUG][2025-09-25 11:31:19,739{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Closing JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@68f4865]
+[DEBUG][2025-09-25 11:31:36,530{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-25 11:31:36,531{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-25 11:31:36,663{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Opening JDBC Connection
+[INFO][2025-09-25 11:31:37,219{yy-MM-dd]][com.alibaba.druid.pool.DruidDataSource]{dataSource-1} inited
+[DEBUG][2025-09-25 11:31:37,222{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Setting autocommit to false on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@48793bef]
+[DEBUG][2025-09-25 11:31:37,226{yy-MM-dd]][Y.mappers.OrderMapper.selectById]==>  Preparing: select `order_code`,`user_name`,`order_price`,`order_date` from `order_information`.`order` where `order_code`=6
+[DEBUG][2025-09-25 11:31:37,240{yy-MM-dd]][Y.mappers.OrderMapper.selectById]==> Parameters: 
+[DEBUG][2025-09-25 11:31:37,250{yy-MM-dd]][Y.mappers.OrderMapper.selectById]<==      Total: 0
+[DEBUG][2025-09-25 11:31:37,251{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Resetting autocommit to true on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@48793bef]
+[DEBUG][2025-09-25 11:31:37,252{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Closing JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@48793bef]
+[DEBUG][2025-09-25 11:31:58,111{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-25 11:31:58,113{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-25 11:31:58,247{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Opening JDBC Connection
+[INFO][2025-09-25 11:31:58,789{yy-MM-dd]][com.alibaba.druid.pool.DruidDataSource]{dataSource-1} inited
+[DEBUG][2025-09-25 11:31:58,792{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Setting autocommit to false on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@3e6f3f28]
+[DEBUG][2025-09-25 11:31:58,796{yy-MM-dd]][Y.mappers.OrderMapper.insertOrder]==>  Preparing: insert into `order_information`.`order`(`order_code`,`user_name`,`order_price`,`order_date`) select ?,?,?,? from dual where not exists (select 1 from `order_information`.`order` where `order_code`=?)
+[DEBUG][2025-09-25 11:31:58,810{yy-MM-dd]][Y.mappers.OrderMapper.insertOrder]==> Parameters: 30(Integer), Tom(String), 100.0(Double), 2025-09-25T11:31:58.241(LocalDateTime), 30(Integer)
+[DEBUG][2025-09-25 11:31:58,820{yy-MM-dd]][Y.mappers.OrderMapper.insertOrder]<==    Updates: 1
+[DEBUG][2025-09-25 11:31:58,820{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Committing JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@3e6f3f28]
+[DEBUG][2025-09-25 11:31:58,823{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Resetting autocommit to true on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@3e6f3f28]
+[DEBUG][2025-09-25 11:31:58,823{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Closing JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@3e6f3f28]
+[DEBUG][2025-09-25 11:37:04,882{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-25 11:37:04,883{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-25 11:37:05,019{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Opening JDBC Connection
+[INFO][2025-09-25 11:37:05,556{yy-MM-dd]][com.alibaba.druid.pool.DruidDataSource]{dataSource-1} inited
+[DEBUG][2025-09-25 11:37:05,559{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Setting autocommit to false on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@409c54f]
+[DEBUG][2025-09-25 11:37:05,563{yy-MM-dd]][Y.mappers.OrderMapper.deleteById]==>  Preparing: delete from `order_information`.`order` where `order_code`=6
+[DEBUG][2025-09-25 11:37:05,578{yy-MM-dd]][Y.mappers.OrderMapper.deleteById]==> Parameters: 
+[DEBUG][2025-09-25 11:37:05,583{yy-MM-dd]][Y.mappers.OrderMapper.deleteById]<==    Updates: 0
+[DEBUG][2025-09-25 11:37:05,584{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Committing JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@409c54f]
+[DEBUG][2025-09-25 11:37:05,584{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Resetting autocommit to true on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@409c54f]
+[DEBUG][2025-09-25 11:37:05,585{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Closing JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@409c54f]
+[DEBUG][2025-09-25 11:37:32,815{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-25 11:37:32,816{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-25 11:37:32,943{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Opening JDBC Connection
+[INFO][2025-09-25 11:37:33,506{yy-MM-dd]][com.alibaba.druid.pool.DruidDataSource]{dataSource-1} inited
+[DEBUG][2025-09-25 11:37:33,508{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Setting autocommit to false on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@6c0d7c83]
+[DEBUG][2025-09-25 11:37:33,513{yy-MM-dd]][Y.mappers.OrderMapper.deleteById]==>  Preparing: delete from `order_information`.`order` where `order_code`=7
+[DEBUG][2025-09-25 11:37:33,528{yy-MM-dd]][Y.mappers.OrderMapper.deleteById]==> Parameters: 
+[DEBUG][2025-09-25 11:37:33,529{yy-MM-dd]][Y.mappers.OrderMapper.deleteById]<==    Updates: 1
+[DEBUG][2025-09-25 11:37:33,530{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Committing JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@6c0d7c83]
+[DEBUG][2025-09-25 11:37:33,532{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Resetting autocommit to true on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@6c0d7c83]
+[DEBUG][2025-09-25 11:37:33,533{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Closing JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@6c0d7c83]
+[DEBUG][2025-09-25 13:24:00,641{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-25 13:24:00,642{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-25 13:24:00,807{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Opening JDBC Connection
+[INFO][2025-09-25 13:24:01,409{yy-MM-dd]][com.alibaba.druid.pool.DruidDataSource]{dataSource-1} inited
+[DEBUG][2025-09-25 13:24:01,411{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Setting autocommit to false on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@573906eb]
+[DEBUG][2025-09-25 13:24:01,415{yy-MM-dd]][Y.mappers.ProductMapper.updateProduct]==>  Preparing: select 1 from dual ZL
+[DEBUG][2025-09-25 13:24:01,429{yy-MM-dd]][Y.mappers.ProductMapper.updateProduct]==> Parameters: 
+[DEBUG][2025-09-25 13:24:34,368{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-25 13:24:34,369{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-25 13:24:34,523{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Opening JDBC Connection
+[INFO][2025-09-25 13:24:35,085{yy-MM-dd]][com.alibaba.druid.pool.DruidDataSource]{dataSource-1} inited
+[DEBUG][2025-09-25 13:24:35,088{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Setting autocommit to false on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@225129c]
+[DEBUG][2025-09-25 13:24:35,093{yy-MM-dd]][Y.mappers.ProductMapper.updateProduct]==>  Preparing: update `order_information`.`product_information` set `product_price`=? where `product_code`=? ZL
+[DEBUG][2025-09-25 13:24:35,109{yy-MM-dd]][Y.mappers.ProductMapper.updateProduct]==> Parameters: 1.0(Double), 99(Integer)
+[DEBUG][2025-09-25 13:27:19,228{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-25 13:27:19,229{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-25 13:27:19,363{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Opening JDBC Connection
+[INFO][2025-09-25 13:27:19,896{yy-MM-dd]][com.alibaba.druid.pool.DruidDataSource]{dataSource-1} inited
+[DEBUG][2025-09-25 13:27:19,899{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Setting autocommit to false on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@41294f8]
+[DEBUG][2025-09-25 13:27:19,903{yy-MM-dd]][Y.mappers.ProductMapper.updateProduct]==>  Preparing: select 1 from dual
+[DEBUG][2025-09-25 13:27:19,917{yy-MM-dd]][Y.mappers.ProductMapper.updateProduct]==> Parameters: 
+[DEBUG][2025-09-25 13:27:19,918{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Committing JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@41294f8]
+[DEBUG][2025-09-25 13:27:19,918{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Resetting autocommit to true on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@41294f8]
+[DEBUG][2025-09-25 13:27:19,920{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Closing JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@41294f8]
+[DEBUG][2025-09-25 13:27:32,919{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-25 13:27:32,920{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-25 13:27:33,049{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Opening JDBC Connection
+[INFO][2025-09-25 13:27:33,585{yy-MM-dd]][com.alibaba.druid.pool.DruidDataSource]{dataSource-1} inited
+[DEBUG][2025-09-25 13:27:33,588{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Setting autocommit to false on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@573906eb]
+[DEBUG][2025-09-25 13:27:33,592{yy-MM-dd]][Y.mappers.ProductMapper.updateProduct]==>  Preparing: update `order_information`.`product_information` set `product_price`=? where `product_code`=?
+[DEBUG][2025-09-25 13:27:33,606{yy-MM-dd]][Y.mappers.ProductMapper.updateProduct]==> Parameters: 1.0(Double), 99(Integer)
+[DEBUG][2025-09-25 13:27:33,618{yy-MM-dd]][Y.mappers.ProductMapper.updateProduct]<==    Updates: 1
+[DEBUG][2025-09-25 13:27:33,618{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Committing JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@573906eb]
+[DEBUG][2025-09-25 13:27:33,622{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Resetting autocommit to true on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@573906eb]
+[DEBUG][2025-09-25 13:27:33,622{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Closing JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@573906eb]
+[DEBUG][2025-09-25 13:45:26,088{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-25 13:45:26,089{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-25 13:46:06,322{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-25 13:46:06,323{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-25 13:46:21,117{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-25 13:46:21,118{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-25 13:46:21,254{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Opening JDBC Connection
+[INFO][2025-09-25 13:46:21,841{yy-MM-dd]][com.alibaba.druid.pool.DruidDataSource]{dataSource-1} inited
+[DEBUG][2025-09-25 13:46:21,843{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Setting autocommit to false on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@225129c]
+[DEBUG][2025-09-25 13:46:21,847{yy-MM-dd]][Y.mappers.OrderMapper.updateOrder]==>  Preparing: update `order_information`.`order` set `order_price`=?,`order_date`=?; select 1 from dual
+[DEBUG][2025-09-25 13:50:13,576{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-25 13:50:13,577{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-25 13:50:13,724{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Opening JDBC Connection
+[INFO][2025-09-25 13:50:14,277{yy-MM-dd]][com.alibaba.druid.pool.DruidDataSource]{dataSource-1} inited
+[DEBUG][2025-09-25 13:50:14,279{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Setting autocommit to false on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@225129c]
+[DEBUG][2025-09-25 13:50:14,284{yy-MM-dd]][Y.mappers.OrderMapper.updateOrder]==>  Preparing: update `order_information`.`order` set `order_price`=`order_price`+?,`order_date`=?; select 1 from dual
+[DEBUG][2025-09-25 13:50:55,095{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-25 13:50:55,095{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-25 13:50:55,243{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Opening JDBC Connection
+[INFO][2025-09-25 13:50:55,762{yy-MM-dd]][com.alibaba.druid.pool.DruidDataSource]{dataSource-1} inited
+[DEBUG][2025-09-25 13:50:55,764{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Setting autocommit to false on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@20435c40]
+[DEBUG][2025-09-25 13:50:55,768{yy-MM-dd]][Y.mappers.OrderMapper.updateOrder]==>  Preparing: update `order_information`.`order` set `order_price`=`order_price`+?,`order_date`=?; select 1 from dual
+[DEBUG][2025-09-25 13:53:34,440{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-25 13:53:34,440{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-25 13:53:34,585{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Opening JDBC Connection
+[INFO][2025-09-25 13:53:35,127{yy-MM-dd]][com.alibaba.druid.pool.DruidDataSource]{dataSource-1} inited
+[DEBUG][2025-09-25 13:53:35,130{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Setting autocommit to false on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@20435c40]
+[DEBUG][2025-09-25 13:53:35,133{yy-MM-dd]][Y.mappers.OrderMapper.updateOrder]==>  Preparing: update `order_information`.`order` set `order_price`=`order_price`+?,`order_date`=?; select 1 from dual
+[DEBUG][2025-09-25 13:53:35,146{yy-MM-dd]][Y.mappers.OrderMapper.updateOrder]==> Parameters: 199.0(Double), 2025-09-25T13:53:34.564(LocalDateTime)
+[DEBUG][2025-09-25 13:56:41,546{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-25 13:56:41,547{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-25 13:56:41,687{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Opening JDBC Connection
+[INFO][2025-09-25 13:56:42,234{yy-MM-dd]][com.alibaba.druid.pool.DruidDataSource]{dataSource-1} inited
+[DEBUG][2025-09-25 13:56:42,236{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Setting autocommit to false on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@571c5681]
+[DEBUG][2025-09-25 13:56:42,240{yy-MM-dd]][Y.mappers.OrderMapper.updateOrder]==>  Preparing: update `order_information`.`order` set `order_price`=`order_price`+?,`order_date`=?;
+[DEBUG][2025-09-25 13:56:42,256{yy-MM-dd]][Y.mappers.OrderMapper.updateOrder]==> Parameters: 199.0(Double), 2025-09-25T13:56:41.667(LocalDateTime)
+[DEBUG][2025-09-25 13:56:42,269{yy-MM-dd]][Y.mappers.OrderMapper.updateOrder]<==    Updates: 24
+[DEBUG][2025-09-25 13:56:42,270{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Committing JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@571c5681]
+[DEBUG][2025-09-25 13:56:42,272{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Resetting autocommit to true on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@571c5681]
+[DEBUG][2025-09-25 13:56:42,273{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Closing JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@571c5681]
+[DEBUG][2025-09-25 13:58:15,790{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-25 13:58:15,791{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-25 13:58:15,934{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Opening JDBC Connection
+[INFO][2025-09-25 13:58:16,490{yy-MM-dd]][com.alibaba.druid.pool.DruidDataSource]{dataSource-1} inited
+[DEBUG][2025-09-25 13:58:16,493{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Setting autocommit to false on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@479ceda0]
+[DEBUG][2025-09-25 13:58:16,499{yy-MM-dd]][Y.mappers.OrderMapper.updateOrder]==>  Preparing: update `order_information`.`order` set `order_price`=`order_price`+?,`order_date`=? where `order_code`=?;
+[DEBUG][2025-09-25 13:58:16,516{yy-MM-dd]][Y.mappers.OrderMapper.updateOrder]==> Parameters: 199.0(Double), 2025-09-25T13:58:15.911(LocalDateTime), 30(String)
+[DEBUG][2025-09-25 13:58:16,528{yy-MM-dd]][Y.mappers.OrderMapper.updateOrder]<==    Updates: 1
+[DEBUG][2025-09-25 13:58:16,529{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Committing JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@479ceda0]
+[DEBUG][2025-09-25 13:58:16,530{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Resetting autocommit to true on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@479ceda0]
+[DEBUG][2025-09-25 13:58:16,531{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Closing JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@479ceda0]
+[DEBUG][2025-09-25 14:06:05,488{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-25 14:06:05,489{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-25 14:06:05,628{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Opening JDBC Connection
+[INFO][2025-09-25 14:06:06,159{yy-MM-dd]][com.alibaba.druid.pool.DruidDataSource]{dataSource-1} inited
+[DEBUG][2025-09-25 14:06:06,161{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Setting autocommit to false on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@25f4878b]
+[DEBUG][2025-09-25 14:06:06,164{yy-MM-dd]][Y.mappers.OrderMapper.updateOrder]==>  Preparing: update `order_information`.`order` set `order_price`=`order_price`-?,`order_date`=? where `order_code`=?;
+[DEBUG][2025-09-25 14:06:06,179{yy-MM-dd]][Y.mappers.OrderMapper.updateOrder]==> Parameters: 199.0(Double), 2025-09-25T14:06:05.603(LocalDateTime), 30(String)
+[DEBUG][2025-09-25 14:06:06,190{yy-MM-dd]][Y.mappers.OrderMapper.updateOrder]<==    Updates: 1
+[DEBUG][2025-09-25 14:06:06,190{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Committing JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@25f4878b]
+[DEBUG][2025-09-25 14:06:06,193{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Resetting autocommit to true on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@25f4878b]
+[DEBUG][2025-09-25 14:06:06,193{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Closing JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@25f4878b]
+[DEBUG][2025-09-25 14:06:27,548{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-25 14:06:27,550{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-25 14:06:27,700{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Opening JDBC Connection
+[INFO][2025-09-25 14:06:28,232{yy-MM-dd]][com.alibaba.druid.pool.DruidDataSource]{dataSource-1} inited
+[DEBUG][2025-09-25 14:06:28,234{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Setting autocommit to false on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@25f4878b]
+[DEBUG][2025-09-25 14:06:28,239{yy-MM-dd]][Y.mappers.OrderMapper.updateOrder]==>  Preparing: select 1 from dual
+[DEBUG][2025-09-25 14:06:28,252{yy-MM-dd]][Y.mappers.OrderMapper.updateOrder]==> Parameters: 
+[DEBUG][2025-09-25 14:06:28,254{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Committing JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@25f4878b]
+[DEBUG][2025-09-25 14:06:28,254{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Resetting autocommit to true on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@25f4878b]
+[DEBUG][2025-09-25 14:06:28,254{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Closing JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@25f4878b]
+[DEBUG][2025-09-25 14:31:55,795{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-25 14:31:55,796{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-25 14:31:55,966{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Opening JDBC Connection
+[INFO][2025-09-25 14:31:56,560{yy-MM-dd]][com.alibaba.druid.pool.DruidDataSource]{dataSource-1} inited
+[DEBUG][2025-09-25 14:31:56,562{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Setting autocommit to false on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@20435c40]
+[DEBUG][2025-09-25 14:31:56,567{yy-MM-dd]][Y.mappers.OrderMapper.selectByPage]==>  Preparing: select `order_code`,`user_name`,`order_price`,`order_date` from `order_information`.`order` order by `order_code` desc limit ?,?
+[DEBUG][2025-09-25 14:31:56,582{yy-MM-dd]][Y.mappers.OrderMapper.selectByPage]==> Parameters: 0(Integer), 5(Integer)
+[DEBUG][2025-09-25 14:32:51,539{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-25 14:32:51,540{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-25 14:32:51,676{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Opening JDBC Connection
+[INFO][2025-09-25 14:32:52,219{yy-MM-dd]][com.alibaba.druid.pool.DruidDataSource]{dataSource-1} inited
+[DEBUG][2025-09-25 14:32:52,221{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Setting autocommit to false on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@4196c360]
+[DEBUG][2025-09-25 14:32:52,226{yy-MM-dd]][Y.mappers.OrderMapper.selectByPage]==>  Preparing: select `order_code`,`user_name`,`order_price`,`order_date` from `order_information`.`order` order by `order_code` desc limit ?,?
+[DEBUG][2025-09-25 14:32:52,241{yy-MM-dd]][Y.mappers.OrderMapper.selectByPage]==> Parameters: 0(Integer), 5(Integer)
+[DEBUG][2025-09-25 14:32:52,254{yy-MM-dd]][Y.mappers.OrderMapper.selectByPage]<==      Total: 5
+[DEBUG][2025-09-25 14:32:52,256{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Resetting autocommit to true on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@4196c360]
+[DEBUG][2025-09-25 14:32:52,257{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Closing JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@4196c360]
+[DEBUG][2025-09-25 14:36:00,198{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-25 14:36:00,200{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-25 14:36:00,346{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Opening JDBC Connection
+[INFO][2025-09-25 14:36:00,903{yy-MM-dd]][com.alibaba.druid.pool.DruidDataSource]{dataSource-1} inited
+[DEBUG][2025-09-25 14:36:00,905{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Setting autocommit to false on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@20435c40]
+[DEBUG][2025-09-25 14:36:00,910{yy-MM-dd]][Y.mappers.ProductMapper.selectByPage]==>  Preparing: select `product_code`,`product_name`,`product_price` from `order_information`.`product_information` order by `order_code` desc limit ?,?
+[DEBUG][2025-09-25 14:36:00,924{yy-MM-dd]][Y.mappers.ProductMapper.selectByPage]==> Parameters: 0(Integer), 5(Integer)
+[DEBUG][2025-09-25 14:36:31,596{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-25 14:36:31,597{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-25 14:36:31,756{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Opening JDBC Connection
+[INFO][2025-09-25 14:36:32,344{yy-MM-dd]][com.alibaba.druid.pool.DruidDataSource]{dataSource-1} inited
+[DEBUG][2025-09-25 14:36:32,346{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Setting autocommit to false on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@20435c40]
+[DEBUG][2025-09-25 14:36:32,351{yy-MM-dd]][Y.mappers.ProductMapper.selectByPage]==>  Preparing: select `product_code`,`product_name`,`product_price` from `order_information`.`product_information` order by `product_code` desc limit ?,?
+[DEBUG][2025-09-25 14:36:32,367{yy-MM-dd]][Y.mappers.ProductMapper.selectByPage]==> Parameters: 0(Integer), 5(Integer)
+[DEBUG][2025-09-25 14:37:42,785{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-25 14:37:42,786{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-25 14:37:42,926{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Opening JDBC Connection
+[INFO][2025-09-25 14:37:43,482{yy-MM-dd]][com.alibaba.druid.pool.DruidDataSource]{dataSource-1} inited
+[DEBUG][2025-09-25 14:37:43,485{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Setting autocommit to false on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@60b4beb4]
+[DEBUG][2025-09-25 14:37:43,488{yy-MM-dd]][Y.mappers.ProductMapper.selectByPage]==>  Preparing: select `product_code`,`product_name`,`product_price` from `order_information`.`product_information` order by `product_code` desc limit ?,?
+[DEBUG][2025-09-25 14:37:43,502{yy-MM-dd]][Y.mappers.ProductMapper.selectByPage]==> Parameters: 0(Integer), 5(Integer)
+[DEBUG][2025-09-25 14:37:43,514{yy-MM-dd]][Y.mappers.ProductMapper.selectByPage]<==      Total: 5
+[DEBUG][2025-09-25 14:37:43,515{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Resetting autocommit to true on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@60b4beb4]
+[DEBUG][2025-09-25 14:37:43,516{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Closing JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@60b4beb4]
+[DEBUG][2025-09-25 15:30:23,289{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-25 15:30:23,291{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-25 15:30:23,450{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Opening JDBC Connection
+[INFO][2025-09-25 15:30:24,034{yy-MM-dd]][com.alibaba.druid.pool.DruidDataSource]{dataSource-1} inited
+[DEBUG][2025-09-25 15:30:24,036{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Setting autocommit to false on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@7d286fb6]
+[DEBUG][2025-09-25 15:30:24,040{yy-MM-dd]][Y.mappers.OrderMapper.deleteById]==>  Preparing: delete from `order_information`.`order` where `order_code`=27
+[DEBUG][2025-09-25 15:30:24,055{yy-MM-dd]][Y.mappers.OrderMapper.deleteById]==> Parameters: 
+[DEBUG][2025-09-25 15:30:24,062{yy-MM-dd]][Y.mappers.OrderMapper.deleteById]<==    Updates: 1
+[DEBUG][2025-09-25 15:30:24,064{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Committing JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@7d286fb6]
+[DEBUG][2025-09-25 15:30:24,065{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Resetting autocommit to true on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@7d286fb6]
+[DEBUG][2025-09-25 15:30:24,066{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Closing JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@7d286fb6]
+[DEBUG][2025-09-25 15:43:38,067{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-25 15:43:38,068{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-25 15:43:38,188{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Opening JDBC Connection
+[INFO][2025-09-25 15:43:38,829{yy-MM-dd]][com.alibaba.druid.pool.DruidDataSource]{dataSource-1} inited
+[DEBUG][2025-09-25 15:43:38,832{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Setting autocommit to false on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@4eaf3684]
+[DEBUG][2025-09-25 15:43:38,837{yy-MM-dd]][Y.mappers.OrderProductMapper.getOrderProductById]==>  Preparing: select `order_code`,`product_code`,`product_name`,`product_price`,`order_price` from `order_information`.`order_product` where `order_code`=?
+[DEBUG][2025-09-25 15:43:38,860{yy-MM-dd]][Y.mappers.OrderProductMapper.getOrderProductById]==> Parameters: 1(Integer)
+[DEBUG][2025-09-25 15:43:38,873{yy-MM-dd]][Y.mappers.OrderProductMapper.getOrderProductById]<==      Total: 0
+[DEBUG][2025-09-25 15:43:38,875{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Resetting autocommit to true on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@4eaf3684]
+[DEBUG][2025-09-25 15:43:38,877{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Closing JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@4eaf3684]
+[DEBUG][2025-09-25 15:43:55,166{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-25 15:43:55,167{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-25 15:43:55,291{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Opening JDBC Connection
+[INFO][2025-09-25 15:43:55,832{yy-MM-dd]][com.alibaba.druid.pool.DruidDataSource]{dataSource-1} inited
+[DEBUG][2025-09-25 15:43:55,834{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Setting autocommit to false on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@5717c37]
+[DEBUG][2025-09-25 15:43:55,838{yy-MM-dd]][Y.mappers.OrderProductMapper.getOrderProductById]==>  Preparing: select `order_code`,`product_code`,`product_name`,`product_price`,`order_price` from `order_information`.`order_product` where `order_code`=?
+[DEBUG][2025-09-25 15:43:55,854{yy-MM-dd]][Y.mappers.OrderProductMapper.getOrderProductById]==> Parameters: 3(Integer)
+[DEBUG][2025-09-25 15:43:55,865{yy-MM-dd]][Y.mappers.OrderProductMapper.getOrderProductById]<==      Total: 2
+[DEBUG][2025-09-25 15:45:26,883{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-25 15:45:26,884{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-25 15:45:27,024{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Opening JDBC Connection
+[INFO][2025-09-25 15:45:27,623{yy-MM-dd]][com.alibaba.druid.pool.DruidDataSource]{dataSource-1} inited
+[DEBUG][2025-09-25 15:45:27,626{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Setting autocommit to false on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@40317ba2]
+[DEBUG][2025-09-25 15:45:27,630{yy-MM-dd]][Y.mappers.OrderProductMapper.getOrderProductById]==>  Preparing: select `order_code`,`product_code`,`product_name`,`product_price`,`order_price` from `order_information`.`order_product` where `order_code`=?
+[DEBUG][2025-09-25 15:45:27,646{yy-MM-dd]][Y.mappers.OrderProductMapper.getOrderProductById]==> Parameters: 3(Integer)
+[DEBUG][2025-09-25 15:45:27,661{yy-MM-dd]][Y.mappers.OrderProductMapper.getOrderProductById]<==      Total: 2
+[DEBUG][2025-09-25 15:45:27,662{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Resetting autocommit to true on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@40317ba2]
+[DEBUG][2025-09-25 15:45:27,663{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Closing JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@40317ba2]
+[DEBUG][2025-09-25 15:45:44,265{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-25 15:45:44,266{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-25 15:45:44,400{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Opening JDBC Connection
+[INFO][2025-09-25 15:45:44,963{yy-MM-dd]][com.alibaba.druid.pool.DruidDataSource]{dataSource-1} inited
+[DEBUG][2025-09-25 15:45:44,965{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Setting autocommit to false on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@45d2ade3]
+[DEBUG][2025-09-25 15:45:44,969{yy-MM-dd]][Y.mappers.OrderProductMapper.getOrderProductById]==>  Preparing: select `order_code`,`product_code`,`product_name`,`product_price`,`order_price` from `order_information`.`order_product` where `order_code`=?
+[DEBUG][2025-09-25 15:45:44,984{yy-MM-dd]][Y.mappers.OrderProductMapper.getOrderProductById]==> Parameters: 3(Integer)
+[DEBUG][2025-09-25 15:45:44,996{yy-MM-dd]][Y.mappers.OrderProductMapper.getOrderProductById]<==      Total: 2
+[DEBUG][2025-09-25 15:46:35,923{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-25 15:46:35,924{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-25 15:46:36,051{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Opening JDBC Connection
+[INFO][2025-09-25 15:46:36,628{yy-MM-dd]][com.alibaba.druid.pool.DruidDataSource]{dataSource-1} inited
+[DEBUG][2025-09-25 15:46:36,631{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Setting autocommit to false on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@45d2ade3]
+[DEBUG][2025-09-25 15:46:36,636{yy-MM-dd]][Y.mappers.OrderProductMapper.getOrderProductById]==>  Preparing: select `order_code`,`product_code`,`product_name`,`product_price`,`order_price` from `order_information`.`order_product` where `order_code`=?
+[DEBUG][2025-09-25 15:46:36,652{yy-MM-dd]][Y.mappers.OrderProductMapper.getOrderProductById]==> Parameters: 3(Integer)
+[DEBUG][2025-09-25 15:46:36,667{yy-MM-dd]][Y.mappers.OrderProductMapper.getOrderProductById]<==      Total: 2
+[DEBUG][2025-09-25 15:46:36,669{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Resetting autocommit to true on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@45d2ade3]
+[DEBUG][2025-09-25 15:46:36,669{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Closing JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@45d2ade3]
+[DEBUG][2025-09-25 15:47:17,031{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-25 15:47:17,032{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-25 15:47:17,148{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Opening JDBC Connection
+[INFO][2025-09-25 15:47:17,686{yy-MM-dd]][com.alibaba.druid.pool.DruidDataSource]{dataSource-1} inited
+[DEBUG][2025-09-25 15:47:17,688{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Setting autocommit to false on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@40317ba2]
+[DEBUG][2025-09-25 15:47:17,693{yy-MM-dd]][Y.mappers.OrderProductMapper.getOrderProductById]==>  Preparing: select `order_code`,`product_code`,`product_name`,`product_price`,`order_price` from `order_information`.`order_product` where `order_code`=?
+[DEBUG][2025-09-25 15:47:17,708{yy-MM-dd]][Y.mappers.OrderProductMapper.getOrderProductById]==> Parameters: 26(Integer)
+[DEBUG][2025-09-25 15:47:17,720{yy-MM-dd]][Y.mappers.OrderProductMapper.getOrderProductById]<==      Total: 2
+[DEBUG][2025-09-25 15:47:17,721{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Resetting autocommit to true on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@40317ba2]
+[DEBUG][2025-09-25 15:47:17,723{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Closing JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@40317ba2]
+[DEBUG][2025-09-25 15:49:38,022{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-25 15:49:38,024{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-25 15:49:38,159{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Opening JDBC Connection
+[INFO][2025-09-25 15:49:38,707{yy-MM-dd]][com.alibaba.druid.pool.DruidDataSource]{dataSource-1} inited
+[DEBUG][2025-09-25 15:49:38,710{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Setting autocommit to false on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@4eaf3684]
+[DEBUG][2025-09-25 15:49:38,714{yy-MM-dd]][Y.mappers.OrderProductMapper.getOrderProductById]==>  Preparing: select `order_code`,`product_code`,`product_name`,`product_price`,`order_price` from `order_information`.`order_product` where `order_code`=?
+[DEBUG][2025-09-25 15:49:38,729{yy-MM-dd]][Y.mappers.OrderProductMapper.getOrderProductById]==> Parameters: 26(Integer)
+[DEBUG][2025-09-25 15:49:38,741{yy-MM-dd]][Y.mappers.OrderProductMapper.getOrderProductById]<==      Total: 2
+[DEBUG][2025-09-25 15:49:38,742{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Resetting autocommit to true on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@4eaf3684]
+[DEBUG][2025-09-25 15:49:38,744{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Closing JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@4eaf3684]
+[DEBUG][2025-09-25 15:54:10,041{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-25 15:54:10,042{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-25 15:54:10,166{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Opening JDBC Connection
+[INFO][2025-09-25 15:54:10,729{yy-MM-dd]][com.alibaba.druid.pool.DruidDataSource]{dataSource-1} inited
+[DEBUG][2025-09-25 15:54:10,732{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Setting autocommit to false on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@5717c37]
+[DEBUG][2025-09-25 15:54:10,737{yy-MM-dd]][Y.mappers.OrderProductMapper.getOrderProductById]==>  Preparing: select `order_code`,`product_code`,`product_name`,`product_price`,`order_price` from `order_information`.`order_product` where `order_code`=?
+[DEBUG][2025-09-25 15:54:10,753{yy-MM-dd]][Y.mappers.OrderProductMapper.getOrderProductById]==> Parameters: 26(Integer)
+[DEBUG][2025-09-25 15:54:10,766{yy-MM-dd]][Y.mappers.OrderProductMapper.getOrderProductById]<==      Total: 2
+[DEBUG][2025-09-25 15:54:10,767{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Resetting autocommit to true on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@5717c37]
+[DEBUG][2025-09-25 15:54:10,768{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Closing JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@5717c37]
+[DEBUG][2025-09-25 15:56:44,060{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-25 15:56:44,061{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-25 15:56:44,185{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Opening JDBC Connection
+[INFO][2025-09-25 15:56:44,756{yy-MM-dd]][com.alibaba.druid.pool.DruidDataSource]{dataSource-1} inited
+[DEBUG][2025-09-25 15:56:44,758{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Setting autocommit to false on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@5717c37]
+[DEBUG][2025-09-25 15:56:44,762{yy-MM-dd]][Y.mappers.OrderProductMapper.getAllOrderProduct]==>  Preparing: select `order_code`,`product_code`,`product_name`,`product_price`,`order_price` from `order_information`.`order_product`
+[DEBUG][2025-09-25 15:56:44,777{yy-MM-dd]][Y.mappers.OrderProductMapper.getAllOrderProduct]==> Parameters: 
+[DEBUG][2025-09-25 15:56:44,791{yy-MM-dd]][Y.mappers.OrderProductMapper.getAllOrderProduct]<==      Total: 38
+[DEBUG][2025-09-25 15:56:44,792{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Resetting autocommit to true on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@5717c37]
+[DEBUG][2025-09-25 15:56:44,793{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Closing JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@5717c37]
+[DEBUG][2025-09-25 16:04:24,301{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-25 16:04:24,302{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-25 16:04:24,433{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Opening JDBC Connection
+[INFO][2025-09-25 16:04:24,971{yy-MM-dd]][com.alibaba.druid.pool.DruidDataSource]{dataSource-1} inited
+[DEBUG][2025-09-25 16:04:24,973{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Setting autocommit to false on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@4eaf3684]
+[DEBUG][2025-09-25 16:04:24,978{yy-MM-dd]][Y.mappers.OrderMapper.insertOrder]==>  Preparing: insert into `order_information`.`order`(`order_code`,`user_name`,`order_price`,`order_date`) select ?,?,?,? from dual where not exists (select 1 from `order_information`.`order` where `order_code`=?)
+[DEBUG][2025-09-25 16:04:24,993{yy-MM-dd]][Y.mappers.OrderMapper.insertOrder]==> Parameters: 31(Integer), Tom(String), 100.0(Double), 2025-09-25T16:04:24.426(LocalDateTime), 31(Integer)
+[DEBUG][2025-09-25 16:04:25,008{yy-MM-dd]][Y.mappers.OrderMapper.insertOrder]<==    Updates: 1
+[DEBUG][2025-09-25 16:04:25,009{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Committing JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@4eaf3684]
+[DEBUG][2025-09-25 16:04:25,010{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Resetting autocommit to true on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@4eaf3684]
+[DEBUG][2025-09-25 16:04:25,010{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Closing JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@4eaf3684]
+[DEBUG][2025-09-25 16:35:02,481{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-25 16:35:02,482{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-25 16:35:02,641{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Opening JDBC Connection
+[INFO][2025-09-25 16:35:03,201{yy-MM-dd]][com.alibaba.druid.pool.DruidDataSource]{dataSource-1} inited
+[DEBUG][2025-09-25 16:35:03,204{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Setting autocommit to false on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@1672fe87]
+[DEBUG][2025-09-25 16:35:03,207{yy-MM-dd]][Y.mappers.OrderMapper.insertOrder]==>  Preparing: insert into `order_information`.`order`(`order_code`,`user_name`,`order_price`,`order_date`) select ?,?,?,? from dual where not exists (select 1 from `order_information`.`order` where `order_code`=?)
+[DEBUG][2025-09-25 16:35:03,223{yy-MM-dd]][Y.mappers.OrderMapper.insertOrder]==> Parameters: 31(Integer), Tom(String), 598.0(Double), 2025-09-25T16:35:02.634(LocalDateTime), 31(Integer)
+[DEBUG][2025-09-25 16:35:03,232{yy-MM-dd]][Y.mappers.OrderMapper.insertOrder]<==    Updates: 0
+[DEBUG][2025-09-25 16:35:03,232{yy-MM-dd]][Y.mappers.OrderMapper.insertOrder]==>  Preparing: insert into `order_information`.`order`(`order_code`,`user_name`,`order_price`,`order_date`) select ?,?,?,? from dual where not exists (select 1 from `order_information`.`order` where `order_code`=?)
+[DEBUG][2025-09-25 16:35:03,233{yy-MM-dd]][Y.mappers.OrderMapper.insertOrder]==> Parameters: 31(Integer), Tom(String), 598.0(Double), 2025-09-25T16:35:02.634(LocalDateTime), 31(Integer)
+[DEBUG][2025-09-25 16:35:03,234{yy-MM-dd]][Y.mappers.OrderMapper.insertOrder]<==    Updates: 0
+[DEBUG][2025-09-25 16:35:03,234{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Committing JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@1672fe87]
+[DEBUG][2025-09-25 16:35:03,235{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Resetting autocommit to true on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@1672fe87]
+[DEBUG][2025-09-25 16:35:03,235{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Closing JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@1672fe87]
+[DEBUG][2025-09-25 16:35:41,717{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-25 16:35:41,718{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-25 16:35:41,856{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Opening JDBC Connection
+[INFO][2025-09-25 16:35:42,410{yy-MM-dd]][com.alibaba.druid.pool.DruidDataSource]{dataSource-1} inited
+[DEBUG][2025-09-25 16:35:42,412{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Setting autocommit to false on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@147a5d08]
+[DEBUG][2025-09-25 16:35:42,417{yy-MM-dd]][Y.mappers.OrderMapper.insertOrder]==>  Preparing: insert into `order_information`.`order`(`order_code`,`user_name`,`order_price`,`order_date`) select ?,?,?,? from dual where not exists (select 1 from `order_information`.`order` where `order_code`=?)
+[DEBUG][2025-09-25 16:35:42,431{yy-MM-dd]][Y.mappers.OrderMapper.insertOrder]==> Parameters: 32(Integer), Tom(String), 598.0(Double), 2025-09-25T16:35:41.849(LocalDateTime), 32(Integer)
+[DEBUG][2025-09-25 16:35:42,441{yy-MM-dd]][Y.mappers.OrderMapper.insertOrder]<==    Updates: 1
+[DEBUG][2025-09-25 16:35:42,441{yy-MM-dd]][Y.mappers.OrderMapper.insertOrder]==>  Preparing: insert into `order_information`.`order`(`order_code`,`user_name`,`order_price`,`order_date`) select ?,?,?,? from dual where not exists (select 1 from `order_information`.`order` where `order_code`=?)
+[DEBUG][2025-09-25 16:35:42,441{yy-MM-dd]][Y.mappers.OrderMapper.insertOrder]==> Parameters: 32(Integer), Tom(String), 598.0(Double), 2025-09-25T16:35:41.849(LocalDateTime), 32(Integer)
+[DEBUG][2025-09-25 16:35:42,442{yy-MM-dd]][Y.mappers.OrderMapper.insertOrder]<==    Updates: 0
+[DEBUG][2025-09-25 16:35:42,443{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Committing JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@147a5d08]
+[DEBUG][2025-09-25 16:35:42,446{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Resetting autocommit to true on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@147a5d08]
+[DEBUG][2025-09-25 16:35:42,446{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Closing JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@147a5d08]
+[DEBUG][2025-09-25 16:36:21,060{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-25 16:36:21,061{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-25 16:36:21,198{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Opening JDBC Connection
+[INFO][2025-09-25 16:36:21,757{yy-MM-dd]][com.alibaba.druid.pool.DruidDataSource]{dataSource-1} inited
+[DEBUG][2025-09-25 16:36:21,759{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Setting autocommit to false on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@5c45d770]
+[DEBUG][2025-09-25 16:36:21,764{yy-MM-dd]][Y.mappers.OrderMapper.insertOrder]==>  Preparing: insert into `order_information`.`order`(`order_code`,`user_name`,`order_price`,`order_date`) select ?,?,?,? from dual where not exists (select 1 from `order_information`.`order` where `order_code`=?)
+[DEBUG][2025-09-25 16:36:21,778{yy-MM-dd]][Y.mappers.OrderMapper.insertOrder]==> Parameters: 33(Integer), Tom(String), 598.0(Double), 2025-09-25T16:36:21.192(LocalDateTime), 33(Integer)
+[DEBUG][2025-09-25 16:36:21,791{yy-MM-dd]][Y.mappers.OrderMapper.insertOrder]<==    Updates: 1
+[DEBUG][2025-09-25 16:44:33,246{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-25 16:44:33,247{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-25 16:44:33,418{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Opening JDBC Connection
+[INFO][2025-09-25 16:44:34,026{yy-MM-dd]][com.alibaba.druid.pool.DruidDataSource]{dataSource-1} inited
+[DEBUG][2025-09-25 16:44:34,028{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Setting autocommit to false on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@2ce6c6ec]
+[DEBUG][2025-09-25 16:44:34,034{yy-MM-dd]][Y.mappers.OrderMapper.insertOrder]==>  Preparing: insert into `order_information`.`order`(`order_code`,`user_name`,`order_price`,`order_date`) select ?,?,?,? from dual where not exists (select 1 from `order_information`.`order` where `order_code`=?)
+[DEBUG][2025-09-25 16:44:34,049{yy-MM-dd]][Y.mappers.OrderMapper.insertOrder]==> Parameters: 33(Integer), Tom(String), 598.0(Double), 2025-09-25T16:44:33.410(LocalDateTime), 33(Integer)
+[DEBUG][2025-09-25 16:44:34,070{yy-MM-dd]][Y.mappers.OrderMapper.insertOrder]<==    Updates: 1
+[DEBUG][2025-09-25 16:44:34,083{yy-MM-dd]][Y.utils.Update.insertToOrderProduct]==>  Preparing: insert into `order_information`.`order_product`(`order_code`,`product_code`,`product_name`,`product_price`,`order_price`) values (?,?,?,?,?) , (?,?,?,?,?)
+[DEBUG][2025-09-25 16:44:34,083{yy-MM-dd]][Y.utils.Update.insertToOrderProduct]==> Parameters: 33(Integer), 1(Integer), 机械键盘(String), 399.0(Double), 598.0(Double), 33(Integer), 2(Integer), 游戏鼠标(String), 199.0(Double), 598.0(Double)
+[DEBUG][2025-09-25 16:44:34,090{yy-MM-dd]][Y.utils.Update.insertToOrderProduct]<==    Updates: 2
+[DEBUG][2025-09-25 16:44:34,090{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Committing JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@2ce6c6ec]
+[DEBUG][2025-09-25 16:44:34,093{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Resetting autocommit to true on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@2ce6c6ec]
+[DEBUG][2025-09-25 16:44:34,093{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Closing JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@2ce6c6ec]
+[DEBUG][2025-09-25 16:45:27,540{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-25 16:45:27,542{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-25 16:45:27,694{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Opening JDBC Connection
+[INFO][2025-09-25 16:45:28,258{yy-MM-dd]][com.alibaba.druid.pool.DruidDataSource]{dataSource-1} inited
+[DEBUG][2025-09-25 16:45:28,262{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Setting autocommit to false on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@147a5d08]
+[DEBUG][2025-09-25 16:45:28,265{yy-MM-dd]][Y.mappers.OrderMapper.insertOrder]==>  Preparing: insert into `order_information`.`order`(`order_code`,`user_name`,`order_price`,`order_date`) select ?,?,?,? from dual where not exists (select 1 from `order_information`.`order` where `order_code`=?)
+[DEBUG][2025-09-25 16:45:28,279{yy-MM-dd]][Y.mappers.OrderMapper.insertOrder]==> Parameters: 34(Integer), Tom(String), 797.0(Double), 2025-09-25T16:45:27.686(LocalDateTime), 34(Integer)
+[DEBUG][2025-09-25 16:45:28,296{yy-MM-dd]][Y.mappers.OrderMapper.insertOrder]<==    Updates: 1
+[DEBUG][2025-09-25 16:45:28,308{yy-MM-dd]][Y.utils.Update.insertToOrderProduct]==>  Preparing: insert into `order_information`.`order_product`(`order_code`,`product_code`,`product_name`,`product_price`,`order_price`) values (?,?,?,?,?) , (?,?,?,?,?) , (?,?,?,?,?)
+[DEBUG][2025-09-25 16:45:28,308{yy-MM-dd]][Y.utils.Update.insertToOrderProduct]==> Parameters: 34(Integer), 1(Integer), 机械键盘(String), 399.0(Double), 797.0(Double), 34(Integer), 2(Integer), 游戏鼠标(String), 199.0(Double), 797.0(Double), 34(Integer), 2(Integer), 游戏鼠标(String), 199.0(Double), 797.0(Double)
+[DEBUG][2025-09-25 16:45:28,311{yy-MM-dd]][Y.utils.Update.insertToOrderProduct]<==    Updates: 3
+[DEBUG][2025-09-25 16:45:28,312{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Committing JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@147a5d08]
+[DEBUG][2025-09-25 16:45:28,314{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Resetting autocommit to true on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@147a5d08]
+[DEBUG][2025-09-25 16:45:28,314{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Closing JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@147a5d08]
+[DEBUG][2025-09-25 16:47:18,187{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-25 16:47:18,189{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-25 16:47:18,328{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Opening JDBC Connection
+[INFO][2025-09-25 16:47:18,860{yy-MM-dd]][com.alibaba.druid.pool.DruidDataSource]{dataSource-1} inited
+[DEBUG][2025-09-25 16:47:18,863{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Setting autocommit to false on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@5c45d770]
+[DEBUG][2025-09-25 16:47:18,867{yy-MM-dd]][Y.mappers.OrderMapper.insertOrder]==>  Preparing: insert into `order_information`.`order`(`order_code`,`user_name`,`order_price`,`order_date`) select ?,?,?,? from dual where not exists (select 1 from `order_information`.`order` where `order_code`=?)
+[DEBUG][2025-09-25 16:47:18,882{yy-MM-dd]][Y.mappers.OrderMapper.insertOrder]==> Parameters: 35(Integer), Tom(String), 797.0(Double), 2025-09-25T16:47:18.321(LocalDateTime), 35(Integer)
+[DEBUG][2025-09-25 16:47:18,895{yy-MM-dd]][Y.mappers.OrderMapper.insertOrder]<==    Updates: 1
+[DEBUG][2025-09-25 16:47:18,910{yy-MM-dd]][Y.utils.Update.insertToOrderProduct]==>  Preparing: insert into `order_information`.`order_product`(`order_code`,`product_code`,`product_name`,`product_price`,`order_price`) values (?,?,?,?,?) , (?,?,?,?,?) , (?,?,?,?,?)
+[DEBUG][2025-09-25 16:47:18,911{yy-MM-dd]][Y.utils.Update.insertToOrderProduct]==> Parameters: 35(Integer), 1(Integer), 机械键盘(String), 399.0(Double), 797.0(Double), 35(Integer), 2(Integer), 游戏鼠标(String), 199.0(Double), 797.0(Double), 35(Integer), 2(Integer), 游戏鼠标(String), 199.0(Double), 797.0(Double)
+[DEBUG][2025-09-25 16:47:18,913{yy-MM-dd]][Y.utils.Update.insertToOrderProduct]<==    Updates: 3
+[DEBUG][2025-09-25 16:47:18,914{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Committing JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@5c45d770]
+[DEBUG][2025-09-25 16:47:18,916{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Resetting autocommit to true on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@5c45d770]
+[DEBUG][2025-09-25 16:47:18,916{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Closing JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@5c45d770]
+[DEBUG][2025-09-25 17:20:10,585{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-25 17:20:10,586{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-25 17:23:04,987{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-25 17:23:04,988{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-25 17:23:05,144{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Opening JDBC Connection
+[INFO][2025-09-25 17:23:05,692{yy-MM-dd]][com.alibaba.druid.pool.DruidDataSource]{dataSource-1} inited
+[DEBUG][2025-09-25 17:23:05,694{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Setting autocommit to false on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@4397ad89]
+[DEBUG][2025-09-25 17:23:05,699{yy-MM-dd]][Y.mappers.OrderMapper.updateOrder]==>  Preparing: update `order_information`.`order` set `order_price`=`order_price`-?,`order_date`=? where `order_code`=?;
+[DEBUG][2025-09-25 17:23:05,715{yy-MM-dd]][Y.mappers.OrderMapper.updateOrder]==> Parameters: 199.0(Double), 2025-09-25T17:23:05.120(LocalDateTime), 30(Integer)
+[DEBUG][2025-09-25 17:23:05,727{yy-MM-dd]][Y.mappers.OrderMapper.updateOrder]<==    Updates: 1
+[DEBUG][2025-09-25 17:25:07,381{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-25 17:25:07,381{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-25 17:25:07,534{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Opening JDBC Connection
+[INFO][2025-09-25 17:25:08,097{yy-MM-dd]][com.alibaba.druid.pool.DruidDataSource]{dataSource-1} inited
+[DEBUG][2025-09-25 17:25:08,099{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Setting autocommit to false on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@4397ad89]
+[DEBUG][2025-09-25 17:25:08,104{yy-MM-dd]][Y.mappers.OrderMapper.updateOrder]==>  Preparing: update `order_information`.`order` set `order_price`=`order_price`+?,`order_date`=? where `order_code`=?;
+[DEBUG][2025-09-25 17:25:08,119{yy-MM-dd]][Y.mappers.OrderMapper.updateOrder]==> Parameters: 199.0(Double), 2025-09-25T17:25:07.509(LocalDateTime), 30(Integer)
+[DEBUG][2025-09-25 17:25:08,129{yy-MM-dd]][Y.mappers.OrderMapper.updateOrder]<==    Updates: 1
+[DEBUG][2025-09-25 17:26:12,573{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-25 17:26:12,574{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-25 17:26:12,828{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Opening JDBC Connection
+[INFO][2025-09-25 17:26:13,373{yy-MM-dd]][com.alibaba.druid.pool.DruidDataSource]{dataSource-1} inited
+[DEBUG][2025-09-25 17:26:13,376{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Setting autocommit to false on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@609db546]
+[DEBUG][2025-09-25 17:26:13,381{yy-MM-dd]][Y.mappers.OrderMapper.updateOrder]==>  Preparing: update `order_information`.`order` set `order_price`=`order_price`+?,`order_date`=? where `order_code`=?;
+[DEBUG][2025-09-25 17:26:13,396{yy-MM-dd]][Y.mappers.OrderMapper.updateOrder]==> Parameters: 199.0(Double), 2025-09-25T17:26:12.794(LocalDateTime), 30(Integer)
+[DEBUG][2025-09-25 17:26:13,406{yy-MM-dd]][Y.mappers.OrderMapper.updateOrder]<==    Updates: 1
+[DEBUG][2025-09-25 17:27:41,799{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-25 17:27:41,800{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-25 17:27:41,950{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Opening JDBC Connection
+[INFO][2025-09-25 17:27:42,489{yy-MM-dd]][com.alibaba.druid.pool.DruidDataSource]{dataSource-1} inited
+[DEBUG][2025-09-25 17:27:42,491{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Setting autocommit to false on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@301eda63]
+[DEBUG][2025-09-25 17:27:42,496{yy-MM-dd]][Y.mappers.OrderMapper.updateOrder]==>  Preparing: update `order_information`.`order` set `order_price`=`order_price`+?,`order_date`=? where `order_code`=?;
+[DEBUG][2025-09-25 17:27:42,510{yy-MM-dd]][Y.mappers.OrderMapper.updateOrder]==> Parameters: 199.0(Double), 2025-09-25T17:27:41.927(LocalDateTime), 30(Integer)
+[DEBUG][2025-09-25 17:27:42,520{yy-MM-dd]][Y.mappers.OrderMapper.updateOrder]<==    Updates: 1
+[DEBUG][2025-09-25 17:27:42,521{yy-MM-dd]][Y.utils.Update.insertNewToOrderProduct]==>  Preparing: insert into `order_information`.`order_product`(`order_code`,`product_code`,`product_name`,`product_price`,`order_price`) values (?,?,?,?,select `order_price` from `order_information`.`order` where `order_code` = ?)
+[DEBUG][2025-09-25 17:30:13,710{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-25 17:30:13,711{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-25 17:30:13,901{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Opening JDBC Connection
+[INFO][2025-09-25 17:30:14,435{yy-MM-dd]][com.alibaba.druid.pool.DruidDataSource]{dataSource-1} inited
+[DEBUG][2025-09-25 17:30:14,438{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Setting autocommit to false on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@301eda63]
+[DEBUG][2025-09-25 17:30:14,442{yy-MM-dd]][Y.mappers.OrderMapper.updateOrder]==>  Preparing: update `order_information`.`order` set `order_price`=`order_price`+?,`order_date`=? where `order_code`=?;
+[DEBUG][2025-09-25 17:30:14,456{yy-MM-dd]][Y.mappers.OrderMapper.updateOrder]==> Parameters: 199.0(Double), 2025-09-25T17:30:13.871(LocalDateTime), 30(Integer)
+[DEBUG][2025-09-25 17:30:14,467{yy-MM-dd]][Y.mappers.OrderMapper.updateOrder]<==    Updates: 1
+[DEBUG][2025-09-25 17:30:14,467{yy-MM-dd]][Y.utils.Update.insertNewToOrderProduct]==>  Preparing: insert into `order_information`.`order_product`(`order_code`,`product_code`,`product_name`,`product_price`,`order_price`) values (?,?,?,?,select `order_price` from `order_information`.`order` where `order_code` = ?)
+[DEBUG][2025-09-25 17:30:14,468{yy-MM-dd]][Y.utils.Update.insertNewToOrderProduct]==> Parameters: 30(Integer), 2(Integer), 游戏鼠标(String), 199.0(Double), 30(Integer)
+[DEBUG][2025-09-25 17:32:15,713{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-25 17:32:15,714{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-25 17:32:15,874{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Opening JDBC Connection
+[INFO][2025-09-25 17:32:16,508{yy-MM-dd]][com.alibaba.druid.pool.DruidDataSource]{dataSource-1} inited
+[DEBUG][2025-09-25 17:32:16,512{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Setting autocommit to false on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@301eda63]
+[DEBUG][2025-09-25 17:32:16,516{yy-MM-dd]][Y.mappers.OrderMapper.updateOrder]==>  Preparing: update `order_information`.`order` set `order_price`=`order_price`+?,`order_date`=? where `order_code`=?;
+[DEBUG][2025-09-25 17:32:16,533{yy-MM-dd]][Y.mappers.OrderMapper.updateOrder]==> Parameters: 199.0(Double), 2025-09-25T17:32:15.849(LocalDateTime), 30(Integer)
+[DEBUG][2025-09-25 17:32:16,546{yy-MM-dd]][Y.mappers.OrderMapper.updateOrder]<==    Updates: 1
+[DEBUG][2025-09-25 17:32:16,547{yy-MM-dd]][Y.utils.Update.insertNewToOrderProduct]==>  Preparing: insert into `order_information`.`order_product`(`order_code`,`product_code`,`product_name`,`product_price`,`order_price`) values (?,?,?,?,(select `order_price` from `order_information`.`order` where `order_code` = ?))
+[DEBUG][2025-09-25 17:32:16,547{yy-MM-dd]][Y.utils.Update.insertNewToOrderProduct]==> Parameters: 30(Integer), 2(Integer), 游戏鼠标(String), 199.0(Double), 30(Integer)
+[DEBUG][2025-09-25 17:32:16,553{yy-MM-dd]][Y.utils.Update.insertNewToOrderProduct]<==    Updates: 1
+[DEBUG][2025-09-25 17:32:16,553{yy-MM-dd]][Y.utils.Update.updateToOrderProduct]==>  Preparing: update `order_information`.`order_product` set `order_price` = (select `order_price` from `order_information`.`order` where `order_code` = ?)
+[DEBUG][2025-09-25 17:32:16,553{yy-MM-dd]][Y.utils.Update.updateToOrderProduct]==> Parameters: 3(Integer)
+[DEBUG][2025-09-25 17:32:16,556{yy-MM-dd]][Y.utils.Update.updateToOrderProduct]<==    Updates: 47
+[DEBUG][2025-09-25 17:32:16,556{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Committing JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@301eda63]
+[DEBUG][2025-09-25 17:32:16,559{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Resetting autocommit to true on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@301eda63]
+[DEBUG][2025-09-25 17:32:16,559{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Closing JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@301eda63]
+[DEBUG][2025-09-25 17:34:07,330{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-25 17:34:07,331{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-25 17:34:07,493{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Opening JDBC Connection
+[INFO][2025-09-25 17:34:08,014{yy-MM-dd]][com.alibaba.druid.pool.DruidDataSource]{dataSource-1} inited
+[DEBUG][2025-09-25 17:34:08,017{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Setting autocommit to false on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@3d246ea3]
+[DEBUG][2025-09-25 17:34:08,021{yy-MM-dd]][Y.mappers.OrderMapper.updateOrder]==>  Preparing: update `order_information`.`order` set `order_price`=`order_price`+?,`order_date`=? where `order_code`=?;
+[DEBUG][2025-09-25 17:34:08,039{yy-MM-dd]][Y.mappers.OrderMapper.updateOrder]==> Parameters: 199.0(Double), 2025-09-25T17:34:07.465(LocalDateTime), 30(Integer)
+[DEBUG][2025-09-25 17:34:08,051{yy-MM-dd]][Y.mappers.OrderMapper.updateOrder]<==    Updates: 1
+[DEBUG][2025-09-25 17:34:08,051{yy-MM-dd]][Y.utils.Update.insertNewToOrderProduct]==>  Preparing: insert into `order_information`.`order_product`(`order_code`,`product_code`,`product_name`,`product_price`,`order_price`) values (?,?,?,?,(select `order_price` from `order_information`.`order` where `order_code` = ?))
+[DEBUG][2025-09-25 17:34:08,052{yy-MM-dd]][Y.utils.Update.insertNewToOrderProduct]==> Parameters: 30(Integer), 2(Integer), 游戏鼠标(String), 199.0(Double), 30(Integer)
+[DEBUG][2025-09-25 17:34:08,054{yy-MM-dd]][Y.utils.Update.insertNewToOrderProduct]<==    Updates: 1
+[DEBUG][2025-09-25 17:34:08,054{yy-MM-dd]][Y.utils.Update.updateToOrderProduct]==>  Preparing: update `order_information`.`order_product` set `order_price` = (select `order_price` from `order_information`.`order` where `order_code` = ?)
+[DEBUG][2025-09-25 17:34:08,055{yy-MM-dd]][Y.utils.Update.updateToOrderProduct]==> Parameters: 3(Integer)
+[DEBUG][2025-09-25 17:34:08,056{yy-MM-dd]][Y.utils.Update.updateToOrderProduct]<==    Updates: 48
+[DEBUG][2025-09-25 17:34:08,056{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Committing JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@3d246ea3]
+[DEBUG][2025-09-25 17:34:08,058{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Resetting autocommit to true on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@3d246ea3]
+[DEBUG][2025-09-25 17:34:08,058{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Closing JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@3d246ea3]
+[DEBUG][2025-09-25 17:35:21,636{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-25 17:35:21,637{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-25 17:35:21,805{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Opening JDBC Connection
+[INFO][2025-09-25 17:35:22,359{yy-MM-dd]][com.alibaba.druid.pool.DruidDataSource]{dataSource-1} inited
+[DEBUG][2025-09-25 17:35:22,361{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Setting autocommit to false on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@609db546]
+[DEBUG][2025-09-25 17:35:22,365{yy-MM-dd]][Y.mappers.OrderMapper.updateOrder]==>  Preparing: update `order_information`.`order` set `order_price`=`order_price`+?,`order_date`=? where `order_code`=?;
+[DEBUG][2025-09-25 17:35:22,381{yy-MM-dd]][Y.mappers.OrderMapper.updateOrder]==> Parameters: 199.0(Double), 2025-09-25T17:35:21.779(LocalDateTime), 30(Integer)
+[DEBUG][2025-09-25 17:35:22,391{yy-MM-dd]][Y.mappers.OrderMapper.updateOrder]<==    Updates: 1
+[DEBUG][2025-09-25 17:35:22,392{yy-MM-dd]][Y.utils.Update.insertNewToOrderProduct]==>  Preparing: insert into `order_information`.`order_product`(`order_code`,`product_code`,`product_name`,`product_price`,`order_price`) values (?,?,?,?,(select `order_price` from `order_information`.`order` where `order_code` = ?))
+[DEBUG][2025-09-25 17:35:22,392{yy-MM-dd]][Y.utils.Update.insertNewToOrderProduct]==> Parameters: 30(Integer), 2(Integer), 游戏鼠标(String), 199.0(Double), 30(Integer)
+[DEBUG][2025-09-25 17:35:22,394{yy-MM-dd]][Y.utils.Update.insertNewToOrderProduct]<==    Updates: 1
+[DEBUG][2025-09-25 17:35:22,395{yy-MM-dd]][Y.utils.Update.updateToOrderProduct]==>  Preparing: update `order_information`.`order_product` set `order_price` = (select `order_price` from `order_information`.`order` where `order_code` = ?)
+[DEBUG][2025-09-25 17:35:22,395{yy-MM-dd]][Y.utils.Update.updateToOrderProduct]==> Parameters: 30(Integer)
+[DEBUG][2025-09-25 17:35:22,396{yy-MM-dd]][Y.utils.Update.updateToOrderProduct]<==    Updates: 49
+[DEBUG][2025-09-25 17:35:22,396{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Committing JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@609db546]
+[DEBUG][2025-09-25 17:35:22,398{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Resetting autocommit to true on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@609db546]
+[DEBUG][2025-09-25 17:35:22,399{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Closing JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@609db546]
+[DEBUG][2025-09-25 17:37:28,725{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-25 17:37:28,726{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-25 17:37:28,872{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Opening JDBC Connection
+[INFO][2025-09-25 17:37:29,411{yy-MM-dd]][com.alibaba.druid.pool.DruidDataSource]{dataSource-1} inited
+[DEBUG][2025-09-25 17:37:29,413{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Setting autocommit to false on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@301eda63]
+[DEBUG][2025-09-25 17:37:29,417{yy-MM-dd]][Y.mappers.OrderMapper.updateOrder]==>  Preparing: update `order_information`.`order` set `order_price`=`order_price`+?,`order_date`=? where `order_code`=?;
+[DEBUG][2025-09-25 17:37:29,433{yy-MM-dd]][Y.mappers.OrderMapper.updateOrder]==> Parameters: 199.0(Double), 2025-09-25T17:37:28.850(LocalDateTime), 30(Integer)
+[DEBUG][2025-09-25 17:37:29,443{yy-MM-dd]][Y.mappers.OrderMapper.updateOrder]<==    Updates: 1
+[DEBUG][2025-09-25 17:37:29,443{yy-MM-dd]][Y.utils.Update.insertNewToOrderProduct]==>  Preparing: insert into `order_information`.`order_product`(`order_code`,`product_code`,`product_name`,`product_price`,`order_price`) values (?,?,?,?,(select `order_price` from `order_information`.`order` where `order_code` = ?))
+[DEBUG][2025-09-25 17:37:29,444{yy-MM-dd]][Y.utils.Update.insertNewToOrderProduct]==> Parameters: 30(Integer), 2(Integer), 游戏鼠标(String), 199.0(Double), 30(Integer)
+[DEBUG][2025-09-25 17:37:29,448{yy-MM-dd]][Y.utils.Update.insertNewToOrderProduct]<==    Updates: 1
+[DEBUG][2025-09-25 17:37:29,448{yy-MM-dd]][Y.utils.Update.updateToOrderProduct]==>  Preparing: update `order_information`.`order_product` set `order_price` = (select `order_price` from `order_information`.`order` where `order_code` = ?) where `order_code` = ?
+[DEBUG][2025-09-25 17:37:29,448{yy-MM-dd]][Y.utils.Update.updateToOrderProduct]==> Parameters: 30(Integer), 30(Integer)
+[DEBUG][2025-09-25 17:37:29,450{yy-MM-dd]][Y.utils.Update.updateToOrderProduct]<==    Updates: 4
+[DEBUG][2025-09-25 17:37:29,450{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Committing JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@301eda63]
+[DEBUG][2025-09-25 17:37:29,452{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Resetting autocommit to true on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@301eda63]
+[DEBUG][2025-09-25 17:37:29,453{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Closing JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@301eda63]
+[DEBUG][2025-09-25 17:38:02,931{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-25 17:38:02,932{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-25 17:38:03,093{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Opening JDBC Connection
+[INFO][2025-09-25 17:38:03,631{yy-MM-dd]][com.alibaba.druid.pool.DruidDataSource]{dataSource-1} inited
+[DEBUG][2025-09-25 17:38:03,634{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Setting autocommit to false on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@3d246ea3]
+[DEBUG][2025-09-25 17:38:03,638{yy-MM-dd]][Y.mappers.OrderMapper.updateOrder]==>  Preparing: update `order_information`.`order` set `order_price`=`order_price`-?,`order_date`=? where `order_code`=?;
+[DEBUG][2025-09-25 17:38:03,650{yy-MM-dd]][Y.mappers.OrderMapper.updateOrder]==> Parameters: 199.0(Double), 2025-09-25T17:38:03.069(LocalDateTime), 30(Integer)
+[DEBUG][2025-09-25 17:38:03,659{yy-MM-dd]][Y.mappers.OrderMapper.updateOrder]<==    Updates: 1
+[DEBUG][2025-09-25 17:38:03,660{yy-MM-dd]][Y.utils.Update.deleteToOrderProduct]==>  Preparing: delete from `order_information`.`order_product` where `order_code` = ? and `product_code` = ?
+[DEBUG][2025-09-25 17:38:03,660{yy-MM-dd]][Y.utils.Update.deleteToOrderProduct]==> Parameters: 30(Integer), 2(Integer)
+[DEBUG][2025-09-25 17:38:03,664{yy-MM-dd]][Y.utils.Update.deleteToOrderProduct]<==    Updates: 4
+[DEBUG][2025-09-25 17:38:03,664{yy-MM-dd]][Y.utils.Update.updateToOrderProduct]==>  Preparing: update `order_information`.`order_product` set `order_price` = (select `order_price` from `order_information`.`order` where `order_code` = ?) where `order_code` = ?
+[DEBUG][2025-09-25 17:38:03,664{yy-MM-dd]][Y.utils.Update.updateToOrderProduct]==> Parameters: 30(Integer), 30(Integer)
+[DEBUG][2025-09-25 17:38:03,665{yy-MM-dd]][Y.utils.Update.updateToOrderProduct]<==    Updates: 0
+[DEBUG][2025-09-25 17:38:03,665{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Committing JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@3d246ea3]
+[DEBUG][2025-09-25 17:38:03,667{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Resetting autocommit to true on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@3d246ea3]
+[DEBUG][2025-09-25 17:38:03,667{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Closing JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@3d246ea3]
+[DEBUG][2025-09-25 17:40:20,140{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-25 17:40:20,141{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-25 17:40:20,305{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Opening JDBC Connection
+[INFO][2025-09-25 17:40:20,846{yy-MM-dd]][com.alibaba.druid.pool.DruidDataSource]{dataSource-1} inited
+[DEBUG][2025-09-25 17:40:20,848{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Setting autocommit to false on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@4397ad89]
+[DEBUG][2025-09-25 17:40:20,852{yy-MM-dd]][Y.mappers.OrderMapper.updateOrder]==>  Preparing: update `order_information`.`order` set `order_price`=`order_price`+?,`order_date`=? where `order_code`=?;
+[DEBUG][2025-09-25 17:40:20,868{yy-MM-dd]][Y.mappers.OrderMapper.updateOrder]==> Parameters: 199.0(Double), 2025-09-25T17:40:20.281(LocalDateTime), 36(Integer)
+[DEBUG][2025-09-25 17:40:20,878{yy-MM-dd]][Y.mappers.OrderMapper.updateOrder]<==    Updates: 0
+[DEBUG][2025-09-25 17:40:20,878{yy-MM-dd]][Y.utils.Update.insertNewToOrderProduct]==>  Preparing: insert into `order_information`.`order_product`(`order_code`,`product_code`,`product_name`,`product_price`,`order_price`) values (?,?,?,?,(select `order_price` from `order_information`.`order` where `order_code` = ?))
+[DEBUG][2025-09-25 17:40:20,879{yy-MM-dd]][Y.utils.Update.insertNewToOrderProduct]==> Parameters: 36(Integer), 2(Integer), 游戏鼠标(String), 199.0(Double), 36(Integer)
+[DEBUG][2025-09-25 17:41:14,594{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-25 17:41:14,595{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-25 17:41:14,722{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Opening JDBC Connection
+[INFO][2025-09-25 17:41:15,257{yy-MM-dd]][com.alibaba.druid.pool.DruidDataSource]{dataSource-1} inited
+[DEBUG][2025-09-25 17:41:15,259{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Setting autocommit to false on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@147a5d08]
+[DEBUG][2025-09-25 17:41:15,263{yy-MM-dd]][Y.mappers.OrderMapper.insertOrder]==>  Preparing: insert into `order_information`.`order`(`order_code`,`user_name`,`order_price`,`order_date`) select ?,?,?,? from dual where not exists (select 1 from `order_information`.`order` where `order_code`=?)
+[DEBUG][2025-09-25 17:41:15,277{yy-MM-dd]][Y.mappers.OrderMapper.insertOrder]==> Parameters: 36(Integer), Tom(String), 797.0(Double), 2025-09-25T17:41:14.716(LocalDateTime), 36(Integer)
+[DEBUG][2025-09-25 17:41:15,287{yy-MM-dd]][Y.mappers.OrderMapper.insertOrder]<==    Updates: 1
+[DEBUG][2025-09-25 17:41:15,299{yy-MM-dd]][Y.utils.Update.insertToOrderProduct]==>  Preparing: insert into `order_information`.`order_product`(`order_code`,`product_code`,`product_name`,`product_price`,`order_price`) values (?,?,?,?,?) , (?,?,?,?,?) , (?,?,?,?,?)
+[DEBUG][2025-09-25 17:41:15,299{yy-MM-dd]][Y.utils.Update.insertToOrderProduct]==> Parameters: 36(Integer), 1(Integer), 机械键盘(String), 399.0(Double), 797.0(Double), 36(Integer), 2(Integer), 游戏鼠标(String), 199.0(Double), 797.0(Double), 36(Integer), 2(Integer), 游戏鼠标(String), 199.0(Double), 797.0(Double)
+[DEBUG][2025-09-25 17:41:15,302{yy-MM-dd]][Y.utils.Update.insertToOrderProduct]<==    Updates: 3
+[DEBUG][2025-09-25 17:41:15,302{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Committing JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@147a5d08]
+[DEBUG][2025-09-25 17:41:15,304{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Resetting autocommit to true on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@147a5d08]
+[DEBUG][2025-09-25 17:41:15,304{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Closing JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@147a5d08]
+[DEBUG][2025-09-25 17:41:43,103{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-25 17:41:43,104{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-25 17:41:43,279{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Opening JDBC Connection
+[INFO][2025-09-25 17:41:43,807{yy-MM-dd]][com.alibaba.druid.pool.DruidDataSource]{dataSource-1} inited
+[DEBUG][2025-09-25 17:41:43,809{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Setting autocommit to false on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@301eda63]
+[DEBUG][2025-09-25 17:41:43,814{yy-MM-dd]][Y.mappers.OrderMapper.updateOrder]==>  Preparing: update `order_information`.`order` set `order_price`=`order_price`+?,`order_date`=? where `order_code`=?;
+[DEBUG][2025-09-25 17:41:43,828{yy-MM-dd]][Y.mappers.OrderMapper.updateOrder]==> Parameters: 199.0(Double), 2025-09-25T17:41:43.247(LocalDateTime), 36(Integer)
+[DEBUG][2025-09-25 17:41:43,839{yy-MM-dd]][Y.mappers.OrderMapper.updateOrder]<==    Updates: 1
+[DEBUG][2025-09-25 17:41:43,839{yy-MM-dd]][Y.utils.Update.insertNewToOrderProduct]==>  Preparing: insert into `order_information`.`order_product`(`order_code`,`product_code`,`product_name`,`product_price`,`order_price`) values (?,?,?,?,(select `order_price` from `order_information`.`order` where `order_code` = ?))
+[DEBUG][2025-09-25 17:41:43,839{yy-MM-dd]][Y.utils.Update.insertNewToOrderProduct]==> Parameters: 36(Integer), 2(Integer), 游戏鼠标(String), 199.0(Double), 36(Integer)
+[DEBUG][2025-09-25 17:41:43,842{yy-MM-dd]][Y.utils.Update.insertNewToOrderProduct]<==    Updates: 1
+[DEBUG][2025-09-25 17:41:43,842{yy-MM-dd]][Y.utils.Update.updateToOrderProduct]==>  Preparing: update `order_information`.`order_product` set `order_price` = (select `order_price` from `order_information`.`order` where `order_code` = ?) where `order_code` = ?
+[DEBUG][2025-09-25 17:41:43,842{yy-MM-dd]][Y.utils.Update.updateToOrderProduct]==> Parameters: 36(Integer), 36(Integer)
+[DEBUG][2025-09-25 17:41:43,844{yy-MM-dd]][Y.utils.Update.updateToOrderProduct]<==    Updates: 4
+[DEBUG][2025-09-25 17:41:43,844{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Committing JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@301eda63]
+[DEBUG][2025-09-25 17:41:43,846{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Resetting autocommit to true on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@301eda63]
+[DEBUG][2025-09-25 17:41:43,848{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Closing JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@301eda63]
+[DEBUG][2025-09-25 17:42:54,711{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-25 17:42:54,712{yy-MM-dd]][org.apache.ibatis.logging.LogFactory]Logging initialized using 'class org.apache.ibatis.logging.log4j.Log4jImpl' adapter.
+[DEBUG][2025-09-25 17:42:54,864{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Opening JDBC Connection
+[INFO][2025-09-25 17:42:55,379{yy-MM-dd]][com.alibaba.druid.pool.DruidDataSource]{dataSource-1} inited
+[DEBUG][2025-09-25 17:42:55,381{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Setting autocommit to false on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@341814d3]
+[DEBUG][2025-09-25 17:42:55,385{yy-MM-dd]][Y.mappers.OrderMapper.updateOrder]==>  Preparing: update `order_information`.`order` set `order_price`=`order_price`-?,`order_date`=? where `order_code`=?;
+[DEBUG][2025-09-25 17:42:55,398{yy-MM-dd]][Y.mappers.OrderMapper.updateOrder]==> Parameters: 399.0(Double), 2025-09-25T17:42:54.839(LocalDateTime), 36(Integer)
+[DEBUG][2025-09-25 17:42:55,408{yy-MM-dd]][Y.mappers.OrderMapper.updateOrder]<==    Updates: 1
+[DEBUG][2025-09-25 17:42:55,409{yy-MM-dd]][Y.utils.Update.deleteToOrderProduct]==>  Preparing: delete from `order_information`.`order_product` where `order_code` = ? and `product_code` = ?
+[DEBUG][2025-09-25 17:42:55,409{yy-MM-dd]][Y.utils.Update.deleteToOrderProduct]==> Parameters: 36(Integer), 1(Integer)
+[DEBUG][2025-09-25 17:42:55,410{yy-MM-dd]][Y.utils.Update.deleteToOrderProduct]<==    Updates: 1
+[DEBUG][2025-09-25 17:42:55,410{yy-MM-dd]][Y.utils.Update.updateToOrderProduct]==>  Preparing: update `order_information`.`order_product` set `order_price` = (select `order_price` from `order_information`.`order` where `order_code` = ?) where `order_code` = ?
+[DEBUG][2025-09-25 17:42:55,410{yy-MM-dd]][Y.utils.Update.updateToOrderProduct]==> Parameters: 36(Integer), 36(Integer)
+[DEBUG][2025-09-25 17:42:55,411{yy-MM-dd]][Y.utils.Update.updateToOrderProduct]<==    Updates: 3
+[DEBUG][2025-09-25 17:42:55,411{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Committing JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@341814d3]
+[DEBUG][2025-09-25 17:42:55,414{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Resetting autocommit to true on JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@341814d3]
+[DEBUG][2025-09-25 17:42:55,414{yy-MM-dd]][org.apache.ibatis.transaction.jdbc.JdbcTransaction]Closing JDBC Connection [com.mysql.cj.jdbc.ConnectionImpl@341814d3]
